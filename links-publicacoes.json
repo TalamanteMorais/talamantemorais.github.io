@@ -12,66 +12,6 @@
     "published_at": "2026-06-02"
   },
   {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6179/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785897%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6178/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785894%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6177/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785895%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6176/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786004%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6137/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786031%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6136/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785934%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6135/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785552%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6134/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2775285%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6133/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785603%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 6132/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785864%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-11-24"
-  },
-  {
     "source": "TCE-SP",
     "title": "TCE-SP - Boletim de Jurisprudência | Tribunal de Contas do Estado de São Paulo",
     "url": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia",
@@ -153,37 +93,217 @@
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência",
     "url": "https://www.tcesc.tc.br/content/jurisprudencia",
-    "published_at": "2026-11-28"
+    "published_at": "2026-11-29"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Informativos de Jurisprudência",
     "url": "https://www.tcesc.tc.br/informativo-de-jurisprud%C3%AAncia",
-    "published_at": "2026-11-28"
+    "published_at": "2026-11-29"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência selecionada - e-Papyrus",
     "url": "https://epapyrus.tce.sc.gov.br/",
-    "published_at": "2026-11-28"
+    "published_at": "2026-11-29"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Jurisprudência",
     "url": "https://www.tcepe.tc.br/internet/index.php/inicio-jurisprudencia",
-    "published_at": "2026-11-28"
+    "published_at": "2026-11-29"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Pesquisa de Jurisprudência",
     "url": "https://sistemas.tce.pe.gov.br/jurisprudencia/PesquisaJurisprudencia!home.action",
-    "published_at": "2026-11-28"
+    "published_at": "2026-11-29"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Deliberações",
     "url": "https://portal.tcepe.tc.br/jurisprudencia/consulta/deliberacoes",
-    "published_at": "2026-11-28"
+    "published_at": "2026-11-29"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - OBRAS E INSTALAÇÕES - A presente Concorrência Eletrônica tem por objeto a contratação de empresa especializada para executar as obras necessárias à r",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Santo-Antonio-do-Monte-3732/CPMP-127-2026-2026-522460",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Concorrência Eletrônica para a Contratação de empresa especializada para execução de cercamento da Escola Municipal de Ensino Fundamental Professora Luzia Rodrigues, localizada na",
+    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]n9/uSsvgUlWa9e/wkQTsY1/XNCXcE1dWft_Dpd7mybbsdBq93sNLEtwu70Xd1b09KWBBQy0HvSa4UvjEYVdRo0_DyTACnvYwo0Oas5Bw1Hk=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - O objeto da presente licitação é a contratação de empresa especializada para execução da obra de construção da Casa da Criança, do Município de São Miguel Arcanjo/SP, em regime de",
+    "url": "https://pncp.gov.br/app/editais/46634333000173-1-000994/2026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - O objeto da presente licitação é a contratação de empresa especializada para execução da obra de construção da Casa da Criança, do Município de São Miguel Arcanjo/SP, em regime de",
+    "url": "https://pncp.gov.br/app/editais/46634333000173-1-000995/2026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA PARA CONSTRUÇÃO DE QUADRA DE GRAMA SINTÉTICA, para Secretaria de Serviços Urbanos e Trânsito, conforme descrito no Anexo I - Termo de Referência deste Edital",
+    "url": "https://pregaobanrisul.com.br/editais/0020_2026/358877",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa para execução de obras e serviços de engenharia relativos à Praça na Orla da Maçanzeira do Município de Santa Maria da Boa Vista/PE, vinculado ao Contrato de",
+    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]qDUySXdtuH0Rq9mpbx6YJJDFk9J2PJzxHhQBaFO7CRHCz_XDFEfAE5uiAan94txxda8QcScKxzs_N6EV8jGhmPXjTxDEUPF7AG3SoXwgfs4=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação integrada de empresa especializada, ou consórcio de empresas, para implantação da Maternidade Estadual de Alto Risco – Porte II, no Município de Ji-Paraná/RO, compreend",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92537303002942026",
+    "published_at": "2026-11-02"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa para Conclusão da UBSI tipo II no Polo Base Kassawá, no Município de Nhamundá - AM, na área de abrangência do DSEI Parintins",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25703003000682026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - : Construção da Base Descentralizada do SAMU, localizada no Bairro da Cohab Zona Urbana do Município de Machados/PE",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/PE/Prefeitura-Municipal-de-Machados-2778/CPMP-9-2026-2026-522411",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS DE ENGENHARIA NA CONSTRUÇÃO DE CRECHE TIPO 2 NO BAIRRO OLARIA, NO MUNICÍPIO DE CANINDÉ DE SÃO FRANCISCO/SE, TERMO DE",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]J/5Cjv4CnomvaJgTwQvtUbQwq1FvwTBpWmnyzOnI_ffIr4twsVNzkfaM2ioeryyKFDj_WotWsLPYiMj51CIbVNeC8I5_HCL9MVmk8HqzgK8=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - REGISTRO DE PREÇOS PARA EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, CONSERVAÇÃO E REFORMAS NOS PRÉDIOS PÚBLICOS MUNICIPAIS, POR EMPREITADA, COM FORNECIMENTO DE MATER",
+    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]eUWVscr/YW24MHyTk7OfeqqOpANzrCYWFaEs7xp3weob6udO9sSGzC5qEpU1K_2o14Lg0bqOqv_drb8gTMhAj5rEiJK2iXhIuVcdM1cJOeA=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM OBRAS DE ENGENHARIA CIVIL PARA REFORMA E AMPLIAÇÃO DA SECRETARIA DE EDUCAÇÃO DO MUNICÍPIO DE MONTADAS/PB",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Montadas-1561/CPMP-11-2026-2026-522453",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE GUARDA-CORPO METÁLICO COM CARACTERÍSTICAS ANTI-ESCALADAS NA PONTE CONSTRUTOR JOÃO ALVES SOBRE O RIO SERGIPE, ENTRE OS MUNICÍPIOS DE ARACAJU",
+    "url": "https://sistema.comprasnet.se.gov.br/publico/WKF.aspx?code=DER-CE0030/2026&validation=54166",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Constitui objeto da presente licitacao a contratacao de empresa especializada para a execucao de obra de engenharia sob o regime de empreitada por preco global com fornecimento d",
+    "url": "https://pncp.gov.br/app/editais/87531976000179-1-000109/2026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SARJETAS EM ESTRADAS LOCALIZADAS NA ÁREA RURAL DO MUNICÍPIO DE CHAPECÓ-SC",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]oZkREpaBU/5VcnISwuYL3IVd6X5FbO7/1i1hZ4mp4kJ_oyX0yCoifvgk/RZ6J1YDx0/h2nYwLau8QuAiwUENyuAkzb5W4kZp1nbGs3eP/Pw=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - Contratação de empresa especializada em obras e serviços de engenharia para a pavimentação de estradas vicinais no município de Bacabeira/MA, CONVÊNI",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/MA/Prefeitura-Municipal-de-Bacabeira-2078/CPMP-011-2026-2026-522491",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa especializada para a construção de 10 (dez) unidades habitacionais no município de São Francisco do Brejão – MA",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98023003000062026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [LICITANET] - Contratação de empesa de engenharia para execução de obra de requalificação do Estádio de futebol, na localidade da Ilhota, no município de Vera Cruz - BA.",
+    "url": "https://licitanet.com.br/sessao/206712",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DA OBRA DE INTERLIGAÇÃO DA RUA ITÁLIA COM A AVENIDA DOS LÍRIOS, NO MUNICÍPIO DE TARUMÃ/SP, VINCULADA À DEMANDA Nº 120119, OBJETO",
+    "url": "https://pncp.gov.br/app/editais/64614449000122-1-003188/2026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA PARA CONSTRUÇÃO DE PISTA DE SKATE/BMX NA RUA DORA LYGIA RICHIERI, Nº 320 – VILA PAULISTA NO MUNICIPIO DE CAM-POS DO JORDÃO-SP, conforme as especificações con",
+    "url": "http://www.licitacaocamposdojordao.com.br",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - Contratação de empresa especializada para a construção do Centro de Convivência, no município de São José do Piauí/PI, conforme projeto básico, plani",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/PI/Prefeitura-Municipal-de-Sao-Jose-do-Piaui-2850/CPMP-005-2026-2026-522267",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - RSD-020110/004571/2026 - Constitui objeto da presente Licitação a contratação de empresa, através de empreitada por PREÇO UNITÁRIO (material + mão de obra), para execução de REFORM",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]y6rP56B4bU2fcILmqNiYkpFAW93_QwwPnqQ/NTAGkWfjzVKFO0lMJFCVIaNYOi9pxC/qXPPiGAuzOxRD8BqMw24O7Jw8wGuJXUyNrnPA9Wc=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REFORMA DO CENTRO CULTURAL, LOCALIZADO NA RUA DOM PEDRO II, S/N, CENTRO, NA SEDE DO MUNICÍPIO DE IBIRAPUÃ-B",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/BA/Prefeitura-Municipal-de-Ibirapua-2327/CPMP-006-2026-2026-522475",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa especializada para execução de obra de engenharia destinada à implantação do Sistema de Esgotamento Sanitário na zona urbana do Município de Elesbão Veloso/P",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]FhL4TzD3YMp7wPKLWlvU9khzxJs2rsad7UQvBstyl_AG4aXo3dlVJd/pKl_cMeAjV/_ZAIylgwQDeLFoiQB_SjLyN0PkdwnBWnti2MOwK90=",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa especializada para construção de Campo de Futebol no município de Francisco Santos – PI, nos termos da tabela abaixo, conforme condições e exigências estabel",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98108303001692026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de solução de engenharia para implantação e execução de infraestrutura pública de educação infantil mediante a Construção de Creche - Tipo 2, no município de Piripiri/P",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98116703000562026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa de engenharia em lotes para melhorias e pintura das Unidades Escolares do município de Lages/SC, dividida em Lote 01: EMEB Mutirão; Lote 02: EMEB Professor A",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98818303006352026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇO DE RECUPERAÇÃO DE ESTRADAS VICINAIS NA ZONA RURAL DO MUNICÍPIO DE MASSAPÊ DO PIAUÍ, EM ATENDIMENTO Á EXECUÇÃO DE AÇÕES DE RESPOSTA,",
+    "url": "https://pncp.gov.br/app/editais/01612591000110-1-000039/2026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa para execução de pavimentação poliédrica na Rodovia Municipal SMI 414, Linha Cacic, com extensão de 540,00m, no Município de São Miguel do Iguaçu/PR, conform",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98788903000452026",
+    "published_at": "2026-11-03"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DESSERVIÇOS PARA AMPLIAÇÃO E REFORMA DA ESCOLA JOÃO CASTELO, POVOADO VARJOTA, MUNICÍPIO DE FORMOSA DA SERRA NEGRA-MA",
+    "url": "http://www.licitaformosadaserranegra.com.br",
+    "published_at": "2026-11-03"
   },
   {
     "source": "TCM-GO",
