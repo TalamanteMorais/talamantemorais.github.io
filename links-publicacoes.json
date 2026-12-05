@@ -153,37 +153,37 @@
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência",
     "url": "https://www.tcesc.tc.br/content/jurisprudencia",
-    "published_at": "2026-12-04"
+    "published_at": "2026-12-05"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Informativos de Jurisprudência",
     "url": "https://www.tcesc.tc.br/informativo-de-jurisprud%C3%AAncia",
-    "published_at": "2026-12-04"
+    "published_at": "2026-12-05"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência selecionada - e-Papyrus",
     "url": "https://epapyrus.tce.sc.gov.br/",
-    "published_at": "2026-12-04"
+    "published_at": "2026-12-05"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Jurisprudência",
     "url": "https://www.tcepe.tc.br/internet/index.php/inicio-jurisprudencia",
-    "published_at": "2026-12-04"
+    "published_at": "2026-12-05"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Pesquisa de Jurisprudência",
     "url": "https://sistemas.tce.pe.gov.br/jurisprudencia/PesquisaJurisprudencia!home.action",
-    "published_at": "2026-12-04"
+    "published_at": "2026-12-05"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Deliberações",
     "url": "https://portal.tcepe.tc.br/jurisprudencia/consulta/deliberacoes",
-    "published_at": "2026-12-04"
+    "published_at": "2026-12-05"
   },
   {
     "source": "PNCP",
@@ -199,33 +199,69 @@
   },
   {
     "source": "PNCP",
-    "title": "PNCP - Adesão a ata de registro de preços visando a Contratação de pessoa jurídica para Prestação de serviços de Gerenciamento de Resíduos Classe I, conforme Lei n° 12.305/2010, para aten",
-    "url": "http://www.portalbomjesusdasselvas.com.br",
-    "published_at": "2026-11-05"
+    "title": "PNCP - [LICITANET] - CREDENCIAMENTO DE INSTITUIÇÕES FINANCEIRAS PARA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS VISANDO O RECOLHIMENTO E REPASSES DE 95% À CONTA BANCÁRIA DO MUNICÍPIO E 5% AO FUNDO N",
+    "url": "https://licitanet.com.br/sessao/207280",
+    "published_at": "2026-11-09"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - Contratação de Credenciamento de Empresa para Prestação de Serviços Medicos Especialistas, conforme previsão contida no edital de chamamento para credenciamento nº 001/2025",
+    "title": "PNCP - Credenciamento de pessoas jurídicas interessadas na prestação de serviços de hospedagem, em hotéis ou pousadas localizados no Município de Santa Rosa do Piauí/PI, para atender as",
+    "url": "https://app2-compras.licitasanrosapi.com.br/pesquisa/9359",
+    "published_at": "2026-11-09"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Credenciamento de pessoa jurídica para prestação de serviço de pedreiro e ajudante de pedreiro para atender as demandas do município de Santa Maria do Suaçuí/MG",
+    "url": "https://app2.licitardigital.com.br/pesquisa/118568",
+    "published_at": "2026-11-09"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS NO FORNECIMENTO DE COMBUSTÍVEIS (GASOLINA COMUM, ETANOL E DIESEL S-10), DEVIDAMENTE INSTALADAS NO MUNICÍPIO DE BOA ESPERANÇA DO NORTE-MT E",
+    "url": "https://transparencia.agilicloud.com.br/prefboaesperanca-mt/licitacoes/licitacao?id=609",
+    "published_at": "2026-11-09"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa para prestação de serviços médico(clínico geral) conforme previsão contida no edital de chamamento para credenciamento nº 001/2025- - - EDITAL CREDENCIAMETO",
     "url": "https://transparencia.chupinguaia.ro.gov.br/novo/LEGISLATIVO/compras-licitacoes/licitacao/2026/6535/3?perPage=10&page=1",
     "published_at": "2026-11-06"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CREDENCIAMENTO DE PESSOAS FÍSICAS OU JURÍDICAS (SOCIEDADE SIMPLES/MEI) PARA A PRESTAÇÃO DE SERVIÇOS DE PINTOR E PEDREIRO PARA ATENDER AS DEMANDAS EVENTUAIS DA CÂMARA MUNICIPAL DE P",
-    "url": "https://pncp.gov.br/app/editais/25213679000128-1-000064/2026",
-    "published_at": "2026-11-05"
+    "title": "PNCP - Credenciamento de pessoas jurídicas especializadas na prestação de serviços de assistência à saúde para atendimento dos usuários do Sistema Único de Saúde (SUS) do Município de Nov",
+    "url": "https://pncp.gov.br/app/editais/08858200000191-1-000033/2026",
+    "published_at": "2026-11-06"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CREDENCIAMENTO DE PESSOAS JURIDICAS PARA PRESTACAO DE SERVICOS DE BORRACHARIA PARA ATENDIMENTO AS DEMANDAS DA FROTA DO MUNICIPIO DE ENGENHEIRO COELHO SP.",
-    "url": "https://pncp.gov.br/app/editais/67996363000108-1-000024/2026",
-    "published_at": "2026-11-05"
+    "title": "PNCP - 1.1. Constitui objeto deste Edital o credenciamento de Leiloeiros Oficiais, pessoas físicas e/ou jurídicas, regularmente matriculados perante Junta Comercial do Estado de Minas Ger",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]eqCKUNx/wg9K8x0wMv0EtP3xeaaVn9Ih782J9R3FZIrgcx_XCh6SGKahdroNvtMf8MYW4VAPiXT1_DEL2Xvco3WsujL0An4x5XDNvPg0I2o=",
+    "published_at": "2026-11-06"
   },
   {
     "source": "PNCP",
     "title": "PNCP - CREDENCIAMENTO DE PESSOAS JURÍDICAS REPRESENTANTES DE ATRAÇÕES ARTÍSTICAS PARA APRESENTAÇÕES EM EVENTOS REALIZADOS NO MUNICÍPIO DE MONTE MOR.",
     "url": "https://pncp.gov.br/app/editais/45787652000156-1-000278/2026",
     "published_at": "2026-11-06"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Credenciamento das instituições privadas com ou sem fins lucrativos, assegurada a preferência às entidades filantrópicas e sem fins lucrativos, para a prestação dos serviços es",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]ylgHG2HJKO454clPhZXnsnGARrfbSFijkFbn3jaWeNE1a89AUA1jlGJf30AEWynJ25DBOp3NrQRlOcCOwGCkUkkQFsHT12ZRdeWSPWgt_pw=",
+    "published_at": "2026-11-09"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CREDENCIAMENTO DE INSTITUIÇÕES FINANCEIRAS AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, INTERESSADAS NA CONCESSÃO DE CRÉDITO PESSOAL (EMPRÉSTIMOS OU CARTÃO DE CRÉDITO), ME",
+    "url": "https://app2.licitardigital.com.br/pesquisa/118312",
+    "published_at": "2026-11-09"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CREDENCIAMENTO de Pessoa s Juridica s para eventual prestacao de servicos de limpeza urbana desobstrucao de sistemas de drenagem manejo arboreo servicos mecanizados suporte o",
+    "url": "https://pncp.gov.br/app/editais/44951515000142-1-000270/2025",
+    "published_at": "2026-11-09"
   },
   {
     "source": "PNCP",
@@ -319,51 +355,15 @@
   },
   {
     "source": "PNCP",
-    "title": "PNCP - [Portal de Compras Públicas] - CREDENCIAMENTO DE INSTITUIÇÕES FINANCEIRAS PARA PRESTAÇÃO DE SERVIÇOS DE RECEBIMENTO E ARRECADAÇÃO DE TRIBUTOS E DEMAIS RECEITAS MUNICIPAIS, EM PADRÃ",
-    "url": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Sao-Jose-do-Herval-2724/CRED-1-2026-2026-522756",
-    "published_at": "2026-11-05"
+    "title": "PNCP - [Portal de Compras Públicas] - Credenciamento de pessoas físicas para prestação de serviços de arbitragem de futebol de campo (árbitro central e árbitro assistente) no Campeonato M",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Caapora-2682/CRED-0004-2026-2026-523664",
+    "published_at": "2026-11-06"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - Credenciamento de empresa(s) especializada(s) para seleção pública e contratação de profissionais oficineiras, por meio de chamamento público, para a prestação de serviços de execu",
-    "url": "https://pncp.gov.br/app/editais/46634580000170-1-000094/2026",
-    "published_at": "2026-11-05"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - CREDENCIAMENTO DE PESSOAS FÍSICAS PARA A PRESTAÇÃO DE SERVIÇO DE TÉCNICO EM SAÚDE BUCAL PARA O CEO - CENTRO DE ESPECIALIDADES ODONTOLÓGICAS (DR. LEOZÓRIO RODRIGUES DE ALMEIDA NETO)",
-    "url": "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/153197/4181---18-09-2026.pdf",
-    "published_at": "2026-11-05"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - CREDENCIAMENTO DE PESSOA FÍSICA E/OU JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS NAS ÁREAS DE GERIATRIA, UROLOGIA, OFTALMOLOGIA, FISIOTERAPIA E PODOLOGIA, PARA ATUAREM JUNTO A SECRETARIA M",
-    "url": "https://pncp.gov.br/app/editais/01612481000159-1-000012/2026",
-    "published_at": "2026-11-05"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - Credenciamento de empresas especializadas na prestação de serviços continuados de administração, gerenciamento e disponibilização de auxílio-alimentação aos servidores beneficiário",
-    "url": "https://pncp.gov.br/app/editais/01630769000156-1-000009/2026",
-    "published_at": "2026-11-05"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - CREDENCIAMENTO DE SERVICOS MEDICOS CLINICO GERAL, GINECOLOGISTA OBSTETRA, MEDICO DE FAMILIA E PEDIATRA",
-    "url": "https://servicos.sjc.sp.gov.br/sa/licitacoes/confirma_download_edital.aspx?id=20523",
-    "published_at": "2026-11-05"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA PRESTAÇÃO DE SERVIÇOS VETERINÁRIOS DE CASTRAÇÃO DE CÃES E GATOS, FÊMEAS E MACHOS, DENTRO DO CONTROLE POPULACIONAS DE CÃES E GATOS DO",
-    "url": "https://portal.tce.rs.gov.br/aplicprod/f?p=50500:10:::NO:10:P10_ID_LICITACAO,P10_PAG_RETORNO,F50500_CD_ORGAO:1611510,14,63900&cs=1niM9c7qSd8cnYkQSl21JV_-Vqe0",
-    "published_at": "2026-11-05"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - O presente Edital tem por objeto o Credenciamento de Pessoas Jurídicas especializadas na área da saúde para a execução de EXAMES e procedimentos ambulatoriais de Média e Alta Comp",
-    "url": "https://portal.tce.rs.gov.br/aplicprod/f?p=50500:10:::NO:10:P10_ID_LICITACAO,P10_PAG_RETORNO,F50500_CD_ORGAO:1611522,14,88216&cs=1WWfd85RG-90BVf8v8kbk4o53dtU",
-    "published_at": "2026-11-05"
+    "title": "PNCP - Credenciamento de LEILOEIROS PÚBLICOS OFICIAIS interessadas em atuar nas licitações, na modalidade Leilão Oficial (exclusivamente eletrônico), para venda de bens imóveis e bens móv",
+    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]NYxt_2ksVaij6cipnxa5JIeK8Jm6zRHN2GyGqDubfz0QNyzZaCtFPn36lNdXwzUg61joiMGVYpA37YtJ9DBz/e7Q26xJOmSxq2xh1mtL4OE=",
+    "published_at": "2026-11-06"
   },
   {
     "source": "TCM-GO",
