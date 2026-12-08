@@ -73,6 +73,12 @@
   },
   {
     "source": "STJ",
+    "title": "STJ - STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
+    "published_at": "2026-12-08"
+  },
+  {
+    "source": "STJ",
     "title": "STJ - Operação 18 Minutos: STJ recebe denúncia contra magistrados do TJMA por venda de decisões",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Operacao-18-Minutos-STJ-recebe-denuncia-contra-magistrados-do-TJMA-por-venda-de-decisoes.aspx",
     "published_at": "2026-12-02"
@@ -126,34 +132,28 @@
     "published_at": "2026-12-04"
   },
   {
-    "source": "STJ",
-    "title": "STJ - Tribunal mantém indenização por falha em airbag, mas reduz valores por culpa concorrente do motorista",
-    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Tribunal-mantem-indenizacao-por-falha-em-airbag--mas-reduz-valores-por-culpa-concorrente-do-motorista.aspx",
-    "published_at": "2026-12-03"
-  },
-  {
     "source": "TCE-SP",
     "title": "TCE-SP - Boletim de Jurisprudência | Tribunal de Contas do Estado de São Paulo",
     "url": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - Pesquisa de Jurisprudência",
     "url": "https://www.tce.sp.gov.br/jurisprudencia",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - Comissão Permanente de Análise de Jurisprudência",
     "url": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia/CPAJ",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - LEI Nº 14.133, DE 1º DE ABRIL DE 2021",
     "url": "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SP",
@@ -175,21 +175,21 @@
   },
   {
     "source": "TCE-SP",
-    "title": "TCE-SP - ARTIGO: Dívida ativa e reforma tributária: uma agenda de responsabilidade fiscal municipal - a arrecadação de 2026, a transição do IBS e os desafios fiscais dos municípios",
-    "url": "https://www.tce.sp.gov.br/6524-artigo-divida-ativa-e-reforma-tributaria-agenda-responsabilidade-fiscal-municipal-arrecadacao",
-    "published_at": "2026-11-25"
-  },
-  {
-    "source": "TCE-SP",
     "title": "TCE-SP - Portal dos Conselhos Municipais | Tribunal de Contas do Estado de São Paulo",
     "url": "https://www.tce.sp.gov.br/portal-conselhos-municipais",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - Teletrabalho",
     "url": "https://www.tce.sp.gov.br/informacoes-teletrabalho",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
+  },
+  {
+    "source": "TCE-SP",
+    "title": "TCE-SP - AUDESP | Tribunal de Contas do Estado de São Paulo",
+    "url": "https://www.tce.sp.gov.br/audesp",
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-MG",
@@ -213,37 +213,37 @@
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência",
     "url": "https://www.tcesc.tc.br/content/jurisprudencia",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Informativos de Jurisprudência",
     "url": "https://www.tcesc.tc.br/informativo-de-jurisprud%C3%AAncia",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência selecionada - e-Papyrus",
     "url": "https://epapyrus.tce.sc.gov.br/",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Jurisprudência",
     "url": "https://www.tcepe.tc.br/internet/index.php/inicio-jurisprudencia",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Pesquisa de Jurisprudência",
     "url": "https://sistemas.tce.pe.gov.br/jurisprudencia/PesquisaJurisprudencia!home.action",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Deliberações",
     "url": "https://portal.tcepe.tc.br/jurisprudencia/consulta/deliberacoes",
-    "published_at": "2026-12-07"
+    "published_at": "2026-12-08"
   },
   {
     "source": "PNCP",
@@ -303,6 +303,12 @@
     "source": "PNCP",
     "title": "PNCP - CONTRATO DE CREDENCIAMENTO DE TÉCNICA DE ENFERMAGEM COM VANESSA CRYSTINA DA COSTA CAVALCANTE CONFORME EDITAL 001/2026",
     "url": "https://pncp.gov.br/app/editais/11924138000101-1-000721/2026",
+    "published_at": "2026-11-09"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação direta, por inexigibilidade de licitação, de empresa especializada para realização de serviços de revisão obrigatória periódica de veículo da frota municipal, visando à",
+    "url": "https://pncp.gov.br/app/editais/83009860000113-1-000294/2026",
     "published_at": "2026-11-09"
   },
   {
@@ -417,12 +423,6 @@
     "source": "PNCP",
     "title": "PNCP - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS NO FORNECIMENTO DE COMBUSTÍVEIS (GASOLINA COMUM, ETANOL E DIESEL S-10), DEVIDAMENTE INSTALADAS NO MUNICÍPIO DE BOA ESPERANÇA DO NORTE-MT E",
     "url": "https://transparencia.agilicloud.com.br/prefboaesperanca-mt/licitacoes/licitacao?id=609",
-    "published_at": "2026-11-09"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - Credenciamento de pessoas jurídicas especializadas para a prestação, sob demanda, de serviços de manutenção preventiva e corretiva dos veículos pertencentes à frota do Município de",
-    "url": "http://transparencia.cosmopolis.sp.gov.br/transparencia",
     "published_at": "2026-11-09"
   },
   {
