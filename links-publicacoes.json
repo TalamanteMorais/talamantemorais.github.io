@@ -12,66 +12,6 @@
     "published_at": "2026-06-02"
   },
   {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3406/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785263%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3405/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2787510%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3404/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785639%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3403/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785501%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3402/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786072%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3401/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786071%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3400/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785602%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3399/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785763%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3398/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785879%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3397/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785878%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
     "source": "STJ",
     "title": "STJ - STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
@@ -103,9 +43,27 @@
   },
   {
     "source": "STJ",
+    "title": "STJ - Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
+    "published_at": "2026-12-15"
+  },
+  {
+    "source": "STJ",
     "title": "STJ - Local de agência em contrato bancário define foro para ações contra instituições financeiras, decide Segunda Seção",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Local-de-agencia-em-contrato-bancario-define-foro-para-acoes-contra-instituicoes-financeiras--decide-Segunda-Secao.aspx",
     "published_at": "2026-12-10"
+  },
+  {
+    "source": "STJ",
+    "title": "STJ - STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-sedia-lancamento-do-livro-Codigo-Tributario-Nacional-Comentado-em-sua-Moldura-Constitucional-em-marco.aspx",
+    "published_at": "2026-12-15"
+  },
+  {
+    "source": "STJ",
+    "title": "STJ - STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
+    "published_at": "2026-12-15"
   },
   {
     "source": "STJ",
@@ -114,46 +72,34 @@
     "published_at": "2026-12-14"
   },
   {
-    "source": "STJ",
-    "title": "STJ - Retrospectiva 2026: no ano da relevância, STJ fortalece precedentes e julga casos de impacto nacional",
-    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Retrospectiva-2026-no-ano-da-relevancia--STJ-fortalece-precedentes-e-julga-casos-de-impacto-nacional.aspx",
-    "published_at": "2026-12-13"
-  },
-  {
-    "source": "STJ",
-    "title": "STJ - Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026",
-    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Caso-Boate-Kiss-e-teses-sobre-calculo-de-pena-por-trafico-marcaram-julgamentos-de-direito-penal-em-2026.aspx",
-    "published_at": "2026-12-13"
-  },
-  {
-    "source": "STJ",
-    "title": "STJ - Questões tributárias, benefícios previdenciários e prompt injection estão entre os destaques no direito público",
-    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx",
-    "published_at": "2026-12-13"
-  },
-  {
     "source": "TCE-SP",
     "title": "TCE-SP - Boletim de Jurisprudência | Tribunal de Contas do Estado de São Paulo",
     "url": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
+  },
+  {
+    "source": "TCE-SP",
+    "title": "TCE-SP - Tribunal de Contas do Estado aponta irregularidades nas contas da Câmara de Guarulhos",
+    "url": "https://www.tce.sp.gov.br/6524-tribunal-contas-estado-aponta-irregularidades-contas-camara-guarulhos",
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - Pesquisa de Jurisprudência",
     "url": "https://www.tce.sp.gov.br/jurisprudencia",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - Comissão Permanente de Análise de Jurisprudência",
     "url": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia/CPAJ",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - LEI Nº 14.133, DE 1º DE ABRIL DE 2021",
     "url": "https://www.tce.sp.gov.br/legislacao-comentada/lei-14133-1o-abril-2021",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-SP",
@@ -169,39 +115,33 @@
   },
   {
     "source": "TCE-SP",
-    "title": "TCE-SP - Sessão Ordinária da Primeira Câmara no dia 7 ocorrerá em novo horário",
-    "url": "https://www.tce.sp.gov.br/6524-sessao-ordinaria-primeira-camara-dia-7-ocorrera-novo-horario",
-    "published_at": "2026-11-26"
-  },
-  {
-    "source": "TCE-SP",
     "title": "TCE-SP - Portal dos Conselhos Municipais | Tribunal de Contas do Estado de São Paulo",
     "url": "https://www.tce.sp.gov.br/portal-conselhos-municipais",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - Teletrabalho",
     "url": "https://www.tce.sp.gov.br/informacoes-teletrabalho",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-SP",
     "title": "TCE-SP - AUDESP | Tribunal de Contas do Estado de São Paulo",
     "url": "https://www.tce.sp.gov.br/audesp",
-    "published_at": "2026-12-14"
+    "published_at": "2026-12-15"
+  },
+  {
+    "source": "TCE-MG",
+    "title": "TCE-MG - Acessibilidade",
+    "url": "https://www.tce.mg.gov.br/DescomplicaJuris/",
+    "published_at": "2026-12-15"
   },
   {
     "source": "TCE-MG",
     "title": "TCE-MG - Acessibilidade",
     "url": "https://www.tce.mg.gov.br/Informativo-de-Jurisprudencia-n-342.html/Noticia/1111629384",
     "published_at": "2026-12-10"
-  },
-  {
-    "source": "TCE-MG",
-    "title": "TCE-MG - Acessibilidade",
-    "url": "https://www.tce.mg.gov.br/DescomplicaJuris/",
-    "published_at": "2026-11-30"
   },
   {
     "source": "TCE-MG",
@@ -213,85 +153,37 @@
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência",
     "url": "https://www.tcesc.tc.br/content/jurisprudencia",
-    "published_at": "2026-12-15"
+    "published_at": "2026-12-16"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Informativos de Jurisprudência",
     "url": "https://www.tcesc.tc.br/informativo-de-jurisprud%C3%AAncia",
-    "published_at": "2026-12-15"
+    "published_at": "2026-12-16"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência selecionada - e-Papyrus",
     "url": "https://epapyrus.tce.sc.gov.br/",
-    "published_at": "2026-12-15"
+    "published_at": "2026-12-16"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Jurisprudência",
     "url": "https://www.tcepe.tc.br/internet/index.php/inicio-jurisprudencia",
-    "published_at": "2026-12-15"
+    "published_at": "2026-12-16"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Pesquisa de Jurisprudência",
     "url": "https://sistemas.tce.pe.gov.br/jurisprudencia/PesquisaJurisprudencia!home.action",
-    "published_at": "2026-12-15"
+    "published_at": "2026-12-16"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Deliberações",
     "url": "https://portal.tcepe.tc.br/jurisprudencia/consulta/deliberacoes",
-    "published_at": "2026-12-15"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - ID: LIC-000045/2026 - PROCESSO LICITATÓRIO DE Nº 047/2026 CONCORRÊNCIA DE Nº 043/2026 EDITAL DE LICITAÇÃO DE Nº 044/2026. Registro de Preços, de demanda futura, para prestação de s",
-    "url": "https://cnif.licitapp.com.br/",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - ID: LIC-000067/2026 PROCESSO LICITATÓRIO DE Nº 064/2026 CONCORRÊNCIA DE Nº 044/2026 EDITAL DE LICITAÇÃO DE Nº 061/2026.Registro de Preços, de demanda futura, para prestação de serv",
-    "url": "https://cnif.licitapp.com.br//",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - Pregão Eletrônico SRP para registro de preços visando à aquisição de equipamentos de radiografia móvel (Aparelhos de Raios-X Móvel Digital), com pagamento parcelado e oportunidade",
-    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25000505007202026",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - Constitui objeto da presente Concorrência a Execução dos Serviços da Obra: IMPLANTAÇÃO E CAPEAMENTO DE DIVERSAS VIAS NO MUNICÍPIO DE SANTA CRUZ DO CAPIBARIBE - PE, através da execu",
-    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]pn8b9l52erhhIAhjnDag41QOs5ZCSlJ97a/YAob9RQfh1eKbkAw/dZjJNURGurVIXQrKJTHOiraV/57MTIjn2d_xGhbDr5UA7t5V8Xd2eQ0=",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - ABERTURA DE PROCESSO DE CONCORRÊNCIA ELETRÔNICA VISANDO CONTRATAÇÃO DE EMPRESA PARA REFORMA DE PARTE DA REDE ELÉTRICA DA UNIDADE DE SAÚDE ESF COHAB.",
-    "url": "https://pregaobanrisul.com.br/editais/0031_2026/359574",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - [LICITANET] - Registro de Preços para futura e eventual Contratação de empresa para prestação de serviços de CONSTRUÇÃO DE PONTES E EXECUÇÃO DE BUEIROS no Município de São Vicente",
-    "url": "https://licitanet.com.br/sessao/208167",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - REGISTRO DE PREÇOS para futura e eventual contratação de empresa especializada na prestação de serviços de apoio técnico em engenharia e arquitetura, sob demanda, no Município de B",
-    "url": "https://app2.licitardigital.com.br/pesquisa/119353",
-    "published_at": "2026-11-16"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - Registro de preços para aquisição de materiais gráficos e materiais personalizados para atendimento das necessidades das diversas Secretarias do Município de Pirapó/RS",
-    "url": "https://pregaobanrisul.com.br/editais/0032_2026/359472",
-    "published_at": "2026-11-16"
+    "published_at": "2026-12-16"
   },
   {
     "source": "PNCP",
@@ -349,81 +241,129 @@
   },
   {
     "source": "PNCP",
-    "title": "PNCP - O objeto da presente licitação é a contratação de obra de engenharia para construção do Ginásio Esportivo do Instituto Federal do Norte de Minas Gerais (IFNMG) – Campus Diamantina,",
-    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15812103003622026",
-    "published_at": "2026-11-16"
+    "title": "PNCP - [LICITANET] - Contratação de empresa de engenharia especializada para execução dos serviços de sinalização viária horizontal em vias urbanas, no Município de Bataguassu/MS.",
+    "url": "https://licitanet.com.br/sessao/208227",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - Contratação de serviços a serem prestados na execução das obras de conclusão da pavimentação em paralelepípedo no Distrito de Vila Antonico no Município de Quixelô/CE, nos moldes d",
-    "url": "http://comprasquixelo.com.br",
-    "published_at": "2026-11-16"
+    "title": "PNCP - O objeto da presente licitação é concessão de uso oneroso de espaço físico destinado a exploração de um restaurante temático com cafeteria, medindo 132,5m2, localizado na Casa de J",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15304503002792026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DA OBRA DE REVITALIZAÇÃO E URBANIZAÇÃO DA AVENIDA JUVENILA OLIVEIRA VIEIRA, NO MUNICÍPIO DE ANGUERA/BA, CONFORME ESPECIFICAÇÕES C",
-    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]TOnx1t0axyjZ68piWAYPbh7DT0buVSkHbfdfon9LzzkTd_aZX0vVtYIj5eP1pnOhQfq3bt/iB0ts9PFMlYERV44hDPKjnXEMr3lkuyRU1Vg=",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Contratação de empresa para a execução da construção de um portal na Rua da Ucrânia, com calçadas, painéis e pêssankas, no Município de Cascavel/PR, utilizando recursos proveniente",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98749303001232026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO DE UMA PRAÇA COM INSTALAÇÃO DE PLAYGROUND NO JARDIM SANTA MÔNICA DO MUNICÍPIO DE GOIOERÊ-PR, CONFORME PROJETOS, PLANILHAS ORÇA",
-    "url": "https://pncp.gov.br/app/editais/78198975000163-1-000232/2026",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Contratação de obra de engenharia comum para a reforma da cantina e implantação da Sala de Qualidade de Vida dos Servidores no IFCE Campus Fortaleza",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15831303000542026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUTAR CONSTRUÇÃO DE CENTRO CULTURAL NO MUNICÍPIO DE PEDRO RÉGIS",
-    "url": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Pedro-Regis-2241/CPMD-013-2026-2026-525343",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Reedição da Contratação de empresa especializada na elaboração de projeto e execução de sistema de transporte vertical (elevadores) para atendimento das necessidades do Hospital Un",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15591403000602026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADAPARA REVITALIZAÇÃO DA PRAÇA TENENTE CASEMIRO, CONFORME TERMO DE CONVENIO Nº 102802/2026, TERMO DE REFERÊNCIA, PROJETO, MEMORIALL DESCRITIVO, ORÇ",
-    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]D99NAegci9rUyERF1if7BquMJegBxaySPsp/EAR70U0GO7WyKtC1cUhP9o/3bWnb1hzbYkV9FK5HEMHnTv8OA/YJpGNKSXiLrso99wH3Gew=",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Contratação de empresas especializadas para a execução de obras de engenharia nas unidades do Instituto Federal do Paraná (IFPR), compreendendo a construção da cobertura do Campus",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15800903004442026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA DE MANUTENÇÃO PREDIAL PREVENTIVA E CORRETIVA DAS EDIFICA",
-    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]vpOSsFgKKqL9Y5URg/zjBNvN9UNaGqH_/rCzdPpQ0i0QrKqkFt3k1h5tx1iMZFRX9yO9Ke4A2HkQkdipg1ugFBeOqfe9g9KMa3Xk2BvsFoc=",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Execução de obras de reforma de vestiários, hall de entrada e construção de 01 (uma) quadra de vôlei de areia com iluminação e cercamento no Estádio Municipal “Abílio Marcelino Lop",
+    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]HTaskQwvZhI08sRyTnMwp0bsxnElOYd9rGwXkH0KH4DFZxxIPExkuyOjH8RJ8mzk3OioalF/GhgmvAXMoIT2Z4XgzcaDjj9SUXFbku3EZoM=",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - Contratação de empresa para executar obra de reconstrução de passagem molhada na localidade de Angelim no município de Varjota - Ceará",
-    "url": "http://precodereferencia.m2atecnologia.com.br/c/VOSTLNERR7-d8CNUoIlLsw.yoPR-D7Me8zC/",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Contratação de empresa especializada para execução de obra de reforma e ampliação do Centro Municipal de Saúde Animal – CEMSA",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98742503000012027",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CONTRATAÇÃO DA PRESTAÇÃO DE SERVIÇOS PARA REFORMA E AMPLIAÇÃO DA UNIDADE BÁSICA DE SAÚDE RURAL NO MUNICÍPIO DE MORADA NOVA-CE",
-    "url": "http://precodereferencia.m2atecnologia.com.br/c/_OR-EkgISECV9V9THuwe3A.6hleva6YZ3kT/",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Contratação de empresa especializada de engenharia para execução de obras e serviços de implantação de rede aérea de distribuição de energia elétrica urbana em baixa tensão (180 me",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98841703000032026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO REFORMA DAS QUADRAS POLIESPORTIVAS DAS VILAS: PIAUI, BAHIA E BRASILIA, NO MUNICIPIO DE SERRA DO ME",
-    "url": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Serra-do-Mel-1071/CPMP-0121-2026-2026-525578",
-    "published_at": "2026-11-16"
+    "title": "PNCP - Contratação de empresa especializada na execução de serviços de engenharia elétrica para a adequação, modernização e ampliação das instalações elétricas e da infraestrutura de rede",
+    "url": "https://bllcompras.com/Process/ProcessView?param1=[gkz]m6u4jwg61bH5aN0zuewvSlOe3zatsgfEUQFTb8YOA6NnTIV42ai5I7ShFEIocnSbrEQQcoosf6K1iK/4C6IKRTN2RaGwIxdTk7UcGeqn8p0=",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - [LICITANET] - Contratação de pessoa jurídica especializada na realização de serviços de reforma e ampliação no cemiterio do Município de Itabela/BA.",
-    "url": "https://licitanet.com.br/sessao/208106",
-    "published_at": "2026-11-16"
+    "title": "PNCP - : EXECUÇÃO de serviço em REFORMA da Área de Pós-Graduação da Faculdade de Medicina de Bauru – USP (FMBRU), conforme condições, quantidades e exigências estabelecidas neste Edital e",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93143703000212026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DO RAMO DE ENGENHARIA PARA A EXECUÇÃO DAS OBRAS DE CONSTRUÇÃO DA SUBPREFEITURA NO DISTRITO DE CAVA GRANDE, MUNICÍPIO DE MARLIÉRIA/MG, SOB O REG",
-    "url": "https://app2.licitardigital.com.br/pesquisa/119346",
-    "published_at": "2026-11-16"
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DE PONTE EM ADUELA DE CONCRETO ARMADO",
+    "url": "https://pncp.gov.br/app/editais/44847663000111-1-000991/2026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "PNCP",
-    "title": "PNCP - Contratação de empresa especializada de engenharia para prestação de serviços de retificação dos emissários de esgoto no Município, conforme normas da ABNT e especificações técnica",
-    "url": "https://app2.licitardigital.com.br/pesquisa/119341",
-    "published_at": "2026-11-16"
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA DO RAMO DE CONSTRUÇÃO CIVIL PARA EXECUÇÃO DAS OBRAS DE REFORMA DA LAVANDERIA E DEPÓSITO DA UBS LAURO BORGES, EM LUCIANÓPOLIS/SP CONFORME EMENDA LOA Nº 2026.0",
+    "url": "https://licitacao.lucianopolis.sp.gov.br:61783/comprasedital/",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços de apoio administrativo e operacional, de forma continuada, compreendendo o forneciment",
+    "url": "https://www.portaldecompraspublicas.com.br/processos/PB/Companhia-Docas-da-Paraiba-1940/RCRMP-008-2026-2026-525867",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de empresa especializada para execução de obras e serviços comuns de engenharia, objetivando a Pavimentação Asfáltica com Drenagem Superficial nos Bairros São Geraldo,",
+    "url": "https://bnccompras.com/Process/ProcessView?param1=[gkz]eLIx/K4h2NZy/tUKWC3GXUY_I4PzQnwFNtwZe43LwwPs1htW8M8yec_FcreJDjB/_CzHeAuWdWsjrQDQl8RgSX1HLV7stfRgthaQOwuvz2A=",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Cobertura metálica para o estande de tiros da Polícia Penal, localizado no Complexo Penitenciário Estadual de Aquiraz - Ceará, nas condições estabelecidas no edital e seus anexos.",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=94300103009492026",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - CONTRATAÇÃO DE EMPRESA PARA MELHORIA DAS CONDIÇÕES FUNCIONAIS E ESTÉTICAS DOS VESTIÁRIOS",
+    "url": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/474/2311076",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de serviços comuns e não contínuos de engenharia para execução de recapeamento asfáltico em CBUQ (concreto betuminoso usinado a quente), em diversas vias públicas do mu",
+    "url": "https://pncp.gov.br/app/editais/55354302000150-1-000206/2026",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - [LICITANET] - Contratação de empresa especializada para EXECUÇÃO DE OBRAS DE COSNTRUÇÃO DE UMA PRAÇA, situada Avenida Presidente Tancredo Neves, s/n, esquina com a Travessa Lucas R",
+    "url": "https://licitanet.com.br/sessao/208262",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Contratação de serviços comuns e não contínuos de engenharia para execução de recapeamento asfáltico em CBUQ (concreto betuminoso usinado a quente), em diversas vias públicas do mu",
+    "url": "https://app2.licitardigital.com.br/pesquisa/119377",
+    "published_at": "2026-11-17"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - Reforma e melhoria de área esportiva e de lazer localizada no Bairro COHAB.",
+    "url": "https://pncp.gov.br/app/editais/46634598000171-1-000528/2026",
+    "published_at": "2026-11-17"
   },
   {
     "source": "TCM-GO",
