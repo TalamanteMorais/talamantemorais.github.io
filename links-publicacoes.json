@@ -12,66 +12,6 @@
     "published_at": "2026-06-02"
   },
   {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3406/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785263%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3405/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2787510%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3404/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785639%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3403/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785501%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3402/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786072%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3401/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786071%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3400/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785602%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3399/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785763%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3398/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785879%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
-    "source": "TCU",
-    "title": "TCU - ACÓRDÃO DE RELAÇÃO 3397/2026 ATA 48/2026 - PLENÁRIO",
-    "url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785878%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
-    "published_at": "2026-12-02"
-  },
-  {
     "source": "STJ",
     "title": "STJ - STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
     "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
@@ -213,37 +153,37 @@
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência",
     "url": "https://www.tcesc.tc.br/content/jurisprudencia",
-    "published_at": "2026-12-20"
+    "published_at": "2026-12-21"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Informativos de Jurisprudência",
     "url": "https://www.tcesc.tc.br/informativo-de-jurisprud%C3%AAncia",
-    "published_at": "2026-12-20"
+    "published_at": "2026-12-21"
   },
   {
     "source": "TCE-SC",
     "title": "TCE-SC - Jurisprudência selecionada - e-Papyrus",
     "url": "https://epapyrus.tce.sc.gov.br/",
-    "published_at": "2026-12-20"
+    "published_at": "2026-12-21"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Jurisprudência",
     "url": "https://www.tcepe.tc.br/internet/index.php/inicio-jurisprudencia",
-    "published_at": "2026-12-20"
+    "published_at": "2026-12-21"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Pesquisa de Jurisprudência",
     "url": "https://sistemas.tce.pe.gov.br/jurisprudencia/PesquisaJurisprudencia!home.action",
-    "published_at": "2026-12-20"
+    "published_at": "2026-12-21"
   },
   {
     "source": "TCE-PE",
     "title": "TCE-PE - Deliberações",
     "url": "https://portal.tcepe.tc.br/jurisprudencia/consulta/deliberacoes",
-    "published_at": "2026-12-20"
+    "published_at": "2026-12-21"
   },
   {
     "source": "PNCP",
@@ -279,6 +219,12 @@
     "source": "PNCP",
     "title": "PNCP - [Portal de Compras Públicas] - CONCORRÊNCIA ELETRÔNICA COM VISTAS A CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA A RECUPERAÇÃO DE 11,5 KM DE ESTRADAS VICINAIS DE ACESSO AOS PROJETOS D",
     "url": "https://www.portaldecompraspublicas.com.br/processos/PA/Prefeitura-Municipal-de-Concordia-do-Para-1273/CPMP-90003-2026-2026-527260",
+    "published_at": "2026-11-23"
+  },
+  {
+    "source": "PNCP",
+    "title": "PNCP - o presente processo tem por objeto a aquisição dos materiais de laboratório que restaram fracassados no Pregão Eletrônico nº 90021/2026 (Processo SEI nº 23533.044168/2025-71). Cons",
+    "url": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15502005000832026",
     "published_at": "2026-11-23"
   },
   {
@@ -418,35 +364,5 @@
     "title": "PNCP - [Portal de Compras Públicas] - Contratação de empresa para prestar serviço na pavimentação de ruas e vias no Município de Livramento – PB.",
     "url": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Livramento-1889/CPMP-009-2026-2026-526980",
     "published_at": "2026-11-23"
-  },
-  {
-    "source": "PNCP",
-    "title": "PNCP - CONTRATAÇÃO DE EMPRESA PARA SERVIÇO DE REFORMA E AMPLIAÇÃO DA CRECHE MARIA TAVARES CAVALCANTE, NO MUNICÍPIO DE ITAITINGA/CE",
-    "url": "https://pncp.gov.br/app/editais/41563628000182-1-000080/2026",
-    "published_at": "2026-11-23"
-  },
-  {
-    "source": "TCM-GO",
-    "title": "TCM-GO - TCMGO recebe Selo Diamante de Transparência Pública",
-    "url": "https://www.tcmgo.tc.br/site/2026/12/tcmgo-recebe-selo-diamante-de-transparencia-publica/",
-    "published_at": "2026-12-10"
-  },
-  {
-    "source": "TCM-GO",
-    "title": "TCM-GO - TCMGO suspende chamamento público para gestão da UPA Jardim Guanabara III",
-    "url": "https://www.tcmgo.tc.br/site/2026/12/tcmgo-suspende-chamamento-publico-para-gestao-da-upa-jardim-guanabara-iii/",
-    "published_at": "2026-12-18"
-  },
-  {
-    "source": "TCM-GO",
-    "title": "TCM-GO - Saiba como foi a sessão do Pleno desta quarta, 9.12",
-    "url": "https://www.tcmgo.tc.br/site/2026/12/saiba-como-foi-a-sessao-do-pleno-desta-quarta-9-12/",
-    "published_at": "2026-12-09"
-  },
-  {
-    "source": "TCM-GO",
-    "title": "TCM-GO - Pleno: saiba como foi a sessão do dia 2.12",
-    "url": "https://www.tcmgo.tc.br/site/2026/12/pleno-saiba-como-foi-a-apreciacao-da-pauta-no-154/",
-    "published_at": "2026-12-03"
   }
 ]
