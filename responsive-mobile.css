@@ -367,17 +367,8 @@
     height: 6px;
   }
 
-  .service-card::after{
-    top: 1rem;
-    right: 1rem;
-    width: 40px;
-    height: 40px;
-    border-radius: 11px;
-    font-size: .9rem;
-  }
-
   .service-title{
-    max-width: calc(100% - 52px);
+    max-width: 100%;
     font-size: 1.55rem;
     line-height: 1.12;
   }

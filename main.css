@@ -1888,3 +1888,21 @@ body.cookie-ativo .whatsapp-button{
   margin-top: .15rem;
   font-size: .9rem;
 }
+
+/* Biblioteca de legislação e jurisprudência: colunas sem vazios entre blocos de tamanhos diferentes */
+.biblioteca-grid{
+  display: block;
+  columns: 2;
+  column-gap: 1rem;
+}
+
+.biblioteca-grid .publicacoes-orgao{
+  margin-bottom: 1rem;
+  break-inside: avoid;
+}
+
+.page-section ul.service-desc{ padding-left: 1.3rem; }
+
+@media (max-width: 700px){
+  .biblioteca-grid{ columns: 1; }
+}

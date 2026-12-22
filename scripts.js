@@ -452,25 +452,66 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const listasPublicacoes = Object.entries(gruposPublicacoes).filter(([, el]) => el);
 
-  /* Pesquisa por palavras, sem distinguir acentos, maiúsculas nem singular e plural. */
+  /* Pesquisa por palavras, sem distinguir acentos, maiúsculas nem singular e plural.
+     O ponto de milhar também é ignorado: "1564" encontra "1.564". */
+  const normalizarBusca = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/(\d)\.(?=\d{3}(?!\d))/g, "$1").toLowerCase();
+  const termosDaBusca = (valor) => normalizarBusca(valor).split(/\s+/).filter(Boolean)
+    .map((t) => (t.length > 4 ? t.replace(/(ao|oes|aos|aes|s)$/, "") : t));
+
+  const ativarBuscaBiblioteca = () => {
+    const caixa = document.getElementById("busca-biblioteca");
+    if (!caixa) return;
+
+    const campo = document.getElementById("busca-biblioteca-campo");
+    const resultado = document.getElementById("busca-biblioteca-resultado");
+    const blocos = [...document.querySelectorAll(".publicacoes-orgao")].map((bloco) => ({
+      bloco,
+      itens: [...bloco.querySelectorAll("li")].map((li) => ({
+        li,
+        texto: normalizarBusca(`${bloco.querySelector("h2").textContent} ${li.textContent}`)
+      }))
+    }));
+
+    campo.addEventListener("input", () => {
+      const termos = termosDaBusca(campo.value);
+      let total = 0;
+      blocos.forEach(({ bloco, itens }) => {
+        let achados = 0;
+        itens.forEach(({ li, texto }) => {
+          li.hidden = !termos.every((t) => texto.includes(t));
+          if (!li.hidden) achados += 1;
+        });
+        bloco.hidden = achados === 0;
+        total += achados;
+      });
+
+      if (!termos.length) resultado.textContent = "";
+      else if (!total) resultado.textContent = "Nada encontrado na biblioteca. Tente outra palavra ou pesquise em Consultas oficiais.";
+      else resultado.textContent = total === 1 ? "1 documento encontrado." : `${total} documentos encontrados.`;
+    });
+
+    caixa.hidden = false;
+  };
+
+  ativarBuscaBiblioteca();
+
   const ativarBuscaPublicacoes = (visiveis, aplicarRolagem) => {
     const caixa = document.getElementById("busca-publicacoes");
     if (!caixa) return;
 
     const campo = document.getElementById("busca-publicacoes-campo");
     const resultado = document.getElementById("busca-publicacoes-resultado");
-    const normalizar = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const grupos = listasPublicacoes
       .map(([orgao, lista]) => ({ orgao, lista, bloco: lista.closest(".publicacoes-orgao") }))
       .filter(({ bloco }) => bloco && !bloco.hidden)
       .map((g) => ({
         ...g,
-        itens: [...g.lista.children].map((li) => ({ li, texto: normalizar(li.textContent) }))
+        itens: [...g.lista.children].map((li) => ({ li, texto: normalizarBusca(li.textContent) }))
       }));
 
     campo.addEventListener("input", () => {
-      const termos = normalizar(campo.value).split(/\s+/).filter(Boolean)
-        .map((t) => (t.length > 4 ? t.replace(/(ao|oes|aos|aes|s)$/, "") : t));
+      const termos = termosDaBusca(campo.value);
       let total = 0;
 
       grupos.forEach(({ orgao, lista, bloco, itens }) => {
