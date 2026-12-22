@@ -17,7 +17,8 @@ DIAS_PERMANENCIA = 30
 DIAS_PERMANENCIA_TCM_BA = 30
 DIAS_PERMANENCIA_TCM_GO = 30
 DIAS_PERMANENCIA_PNCP = 30
-MINIMO_AUTOMATICOS_PARA_SALVAR = 20
+DIAS_BUSCA_PNCP = 3
+MINIMO_AUTOMATICOS_PARA_SALVAR = 10
 
 LIMITE_AUTOMATICO_POR_ORGAO = {
 
@@ -767,6 +768,31 @@ def pontuar_texto(texto: str) -> int:
 
     return pontuacao
 
+# Filtro final por tema: só licitações, contratos e gestão pública. Vale para o título.
+# TCU e PNCP ficam de fora, porque os títulos deles são o número do acórdão ou o objeto da compra.
+FONTES_SEM_FILTRO_DE_TEMA = ("TCU", "PNCP")
+TERMOS_TEMA = re.compile(
+    r"14\.133|\blicita|\bcontratac\w* (?:public|direta)|contrat\w* (?:administrativ|public)|\bpregao|\bpregoeir"
+    r"|\bedita(?:l|is)\b|concorrencia (?:publica|eletronica)|dispensa de licitacao|inexigibilidade de licitacao"
+    r"|registro de precos|\bcredenciamento|compras? publica|obras? publica|servicos? publico|recursos publicos"
+    r"|administracao publica|gestao (?:publica|fiscal|municipal)|\bmunicip|\bprefeit|camaras? (?:de|municipa)"
+    r"|servidor(?:es)? publico|improbidade|fazenda publica|concess(?:ao|oes) (?:de servico|public)|parcerias? publico"
+    r"|terceiro setor|emendas? parlamentar|\bconvenios?\b|controle (?:externo|interno)|contas (?:do|da|de|public|anuais)"
+    r"|responsabilidade fiscal|\bjurisprud|\bdeliberac|\binformativo"
+)
+TERMOS_FORA_DO_TEMA = re.compile(
+    r"magistrad|desembargador|\bjuiz(?:es|a|as)?\b|venda de decis|\bpris(?:ao|oes)\b|acessibilidade"
+    r"|\bcomissao permanente|portal dos conselhos|el nino|conexao saude"
+)
+
+
+def dentro_do_tema(item: LinkItem) -> bool:
+    if item.source in FONTES_SEM_FILTRO_DE_TEMA:
+        return True
+    titulo = normalizar_busca(re.sub(r"^[A-Z-]+ - ", "", item.title))
+    return bool(TERMOS_TEMA.search(titulo)) and not TERMOS_FORA_DO_TEMA.search(titulo)
+
+
 def pontuar_item(item: LinkItem) -> int:
     return pontuar_texto(f"{item.source} {item.title}")
 def data_dentro_da_janela(data_publicacao: datetime | None, dias: int) -> bool:
@@ -970,7 +996,7 @@ def normalizar_lista(itens: Iterable[LinkItem]) -> list[LinkItem]:
     filtrados = [
         item
         for item in unicos.values()
-        if dentro_da_janela_por_orgao(item)
+        if dentro_da_janela_por_orgao(item) and dentro_do_tema(item)
     ]
     por_orgao: dict[str, list[LinkItem]] = {
         "TCU": [],
@@ -999,6 +1025,8 @@ def normalizar_lista(itens: Iterable[LinkItem]) -> list[LinkItem]:
             ),
             reverse=True,
         )
+        if orgao == "PNCP":
+            itens_orgao.sort(key=lambda item: item.published_at, reverse=True)
         limite = LIMITE_AUTOMATICO_POR_ORGAO.get(orgao, 10)
         resultado.extend(itens_orgao[:limite])
 
@@ -1135,6 +1163,7 @@ def coletar_tce_mg() -> list[LinkItem]:
         janela_func=dentro_da_janela,
         prefixo="TCE-MG",
     )
+    resultados = [item for item in resultados if dentro_do_tema(item)]
 
     if resultados:
         return resultados
@@ -1344,7 +1373,7 @@ def coletar_stj_jurisprudencia() -> list[LinkItem]:
 
 def coletar_pncp_contratacoes() -> list[LinkItem]:
     resultados: list[LinkItem] = []
-    data_inicial, data_final = data_pncp_param(DIAS_PERMANENCIA)
+    data_inicial, data_final = data_pncp_param(DIAS_BUSCA_PNCP)
 
     for modalidade in PNCP_MODALIDADES:
         pagina = 1
@@ -1388,6 +1417,10 @@ def coletar_pncp_contratacoes() -> list[LinkItem]:
                 link_sistema_origem = str(registro.get("linkSistemaOrigem", "")).strip()
                 data_publicacao = str(registro.get("dataPublicacaoPncp", "")).strip()
                 modalidade_nome = str(registro.get("modalidadeNome", "")).strip()
+                encerramento = parse_data(str(registro.get("dataEncerramentoProposta") or ""))
+                if encerramento is not None and encerramento < agora_utc():
+                    descartados_fora_janela += 1
+                    continue
                 info_complementar = str(registro.get("informacaoComplementar", "")).strip()
 
                 amparo = registro.get("amparoLegal") or {}

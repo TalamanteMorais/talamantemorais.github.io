@@ -47,7 +47,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <!-- FONTES, ESTILOS E RECURSOS VISUAIS -->
-  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="main.css?v=20261222-01">
   <link rel="stylesheet" href="visual-law.css">
   <link rel="stylesheet" href="responsive-mobile.css">
   <!-- Google tag (gtag.js) -->
@@ -72,7 +72,7 @@
       <p>Advocacia Pública Municipal</p>
     </div>
     <div class="brand-logo-wrap" aria-hidden="true">
-      <img class="brand-logo-img" src="img/logo_apm.png" alt="" width="108" height="108" loading="eager" decoding="async">
+      <img class="brand-logo-img" src="img/logo_apm.webp" alt="" width="108" height="108" loading="eager" decoding="async">
     </div>
   </div>
 </header>
@@ -88,7 +88,6 @@
   <a href="#servicos">Serviços</a>
   <a href="#publicacoes">Conteúdos</a>
   <a href="#contato">Contato</a>
-  <button class="nav-access-btn" type="button" data-access-open="login">Área do usuário</button>
 </nav>
 
 <!-- CONTEÚDO PRINCIPAL DO SITE -->
@@ -312,34 +311,6 @@ Mensagem enviada com sucesso. O recebimento da mensagem não caracteriza contrat
 </main>
 
 <!-- ÁREA RESERVADA: ACESSO, CADASTRO E RECUPERAÇÃO -->
-<div class="access-backdrop" id="access-backdrop" hidden>
-  <section class="access-modal" role="dialog" aria-modal="true" aria-labelledby="access-title">
-    <button class="access-close" type="button" aria-label="Fechar área do usuário">×</button>
-    <div class="access-brand">
-      <span>TM</span>
-      <div><strong>Área reservada</strong><small>Talamante Morais</small></div>
-    </div>
-    <h2 id="access-title">Acessar sua conta</h2>
-    <p class="access-intro">Consulte materiais e comunicações disponibilizados pelo escritório.</p>
-    <p class="access-demo-note">Ambiente demonstrativo. Nenhuma credencial é enviada ou armazenada.</p>
-
-    <form class="access-form" id="access-form">
-      <label class="access-name" hidden>Nome completo<input name="nome" autocomplete="name"></label>
-      <label class="access-email">E-mail<input name="email" type="email" autocomplete="email" required></label>
-      <label class="access-password">Senha<input name="senha" type="password" minlength="8" autocomplete="current-password" required><small>Mínimo de 8 caracteres.</small></label>
-      <label class="access-consent" hidden><input name="consentimento" type="checkbox"> Li e concordo com a <a href="privacidade.html">Política de Privacidade</a>.</label>
-      <button class="cta-btn access-submit" type="submit">Entrar</button>
-    </form>
-
-    <p class="access-notice" role="status" hidden></p>
-    <div class="access-links">
-      <button type="button" data-access-view="recover">Esqueci minha senha</button>
-      <button type="button" data-access-view="signup">Criar cadastro (em breve)</button>
-      <button type="button" data-access-view="login" hidden>← Voltar para o acesso</button>
-    </div>
-  </section>
-</div>
-
 <!-- RODAPÉ INSTITUCIONAL -->
 
 <footer role="contentinfo">
@@ -368,7 +339,7 @@ Mensagem enviada com sucesso. O recebimento da mensagem não caracteriza contrat
 
 <!-- SCRIPTS FINAIS E FUNCIONALIDADES COMPLEMENTARES -->
 
-<script src="scripts.js" defer></script>
+<script src="scripts.js?v=20261222-01" defer></script>
 
 </body>
 </html>

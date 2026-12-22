@@ -884,6 +884,11 @@ button[type="submit"]:focus-visible{
   margin-bottom: clamp(12px, 3vw, 20px);
   font-size: clamp(0.9rem, 2vw, 1rem);
 }
+#mensagem-sucesso.mensagem-erro{
+  background-color: #fdecea;
+  color: #8f1d14;
+}
+.publicacoes-orgao[hidden]{ display:none; }
 /* ======================== 18. CARROSSEL ======================== */
 .carousel-container{
   position: relative;
