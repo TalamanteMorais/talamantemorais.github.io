@@ -266,43 +266,103 @@ document.addEventListener("DOMContentLoaded", function () {
 
   atualizarTransform();
 
-  /* ======================== FORMULÁRIO → WHATSAPP ======================== */
-  /* O site não recebe nem guarda a mensagem: ela é aberta no WhatsApp do visitante, que conclui o envio. */
+  /* ======================== FORMULÁRIO → E-MAIL ======================== */
+  /* O Make recebe a mensagem, envia ao e-mail do escritório e devolve o visitante ao site com o
+     resultado (?contato=enviado ou ?contato=erro). O envio navega pela página porque a política de
+     segurança do site (connect-src) não permite chamadas em segundo plano a esse endereço. */
+  const ENDERECO_FORMULARIO = "https://hook.us2.make.com/m6fd94txldsal8f871rupdqfr9n2t3v6";
+  const RASCUNHO_FORMULARIO = "contato-rascunho";
   const form = document.getElementById("contato-form");
 
   if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
+    const campos = ["nome", "email", "mensagem"].map((id) => document.getElementById(id));
+    const [campoNome, campoEmail, campoMensagem] = campos;
+    const aviso = document.getElementById("mensagem-sucesso");
+    const botao = form.querySelector('button[type="submit"]');
 
-      const nome = document.getElementById("nome").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const mensagem = document.getElementById("mensagem").value.trim();
-      const aviso = document.getElementById("mensagem-sucesso");
+    const exibirAviso = (texto, erro) => {
+      aviso.classList.toggle("mensagem-erro", erro);
+      aviso.style.display = "block";
+      aviso.textContent = texto;
+    };
 
-      const exibirAviso = (texto, erro) => {
-        aviso.classList.toggle("mensagem-erro", erro);
-        aviso.style.display = "block";
-        aviso.textContent = texto;
-      };
+    const guardarRascunho = () => {
+      try {
+        sessionStorage.setItem(RASCUNHO_FORMULARIO, JSON.stringify(campos.map((c) => c.value)));
+      } catch (_) { /* sem armazenamento, só não há recuperação do texto */ }
+    };
 
-      if (!nome || !mensagem) {
-        exibirAviso("Por favor, preencha o nome e a mensagem.", true);
-        return;
-      }
+    const recuperarRascunho = () => {
+      try {
+        const valores = JSON.parse(sessionStorage.getItem(RASCUNHO_FORMULARIO) || "[]");
+        campos.forEach((c, i) => { c.value = valores[i] || c.value; });
+      } catch (_) { /* idem */ }
+    };
 
-      const texto = ["Contato pelo site", `Nome: ${nome}`, email && `E-mail: ${email}`, mensagem]
+    const apagarRascunho = () => {
+      try { sessionStorage.removeItem(RASCUNHO_FORMULARIO); } catch (_) { /* idem */ }
+    };
+
+    const resultado = new URLSearchParams(window.location.search).get("contato");
+
+    if (resultado === "enviado") {
+      apagarRascunho();
+      exibirAviso("Mensagem enviada com sucesso. O recebimento não caracteriza contratação nem início de atendimento jurídico.", false);
+    } else if (resultado === "erro") {
+      recuperarRascunho();
+      apagarRascunho();
+      exibirAviso("Não foi possível enviar a mensagem. Tente novamente ou ", true);
+      const texto = ["Contato pelo site", campoNome.value && `Nome: ${campoNome.value}`, campoMensagem.value]
         .filter(Boolean)
         .join("\n");
-
       const link = document.createElement("a");
       link.href = `${form.action}?text=${encodeURIComponent(texto)}`;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
-      link.textContent = "abra a conversa por aqui";
-
-      exibirAviso("Para concluir, envie a mensagem no WhatsApp. Se ele não abrir, ", false);
+      link.textContent = "envie pelo WhatsApp";
       aviso.append(link, ".");
-      link.click();
+    }
+
+    if (resultado) {
+      window.history.replaceState(null, "", `${window.location.pathname}#contato`);
+      window.addEventListener("load", () => setTimeout(() => aviso.scrollIntoView({ block: "center" }), 100));
+    }
+
+    /* Ao voltar pelo navegador, o botão precisa estar liberado. */
+    window.addEventListener("pageshow", () => { botao.disabled = false; botao.textContent = "Enviar"; });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const dados = {
+        nome: campoNome.value.trim(),
+        email: campoEmail.value.trim(),
+        mensagem: campoMensagem.value.trim(),
+        website: document.getElementById("website").value
+      };
+
+      if (!dados.nome || !dados.mensagem || !/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(dados.email)) {
+        exibirAviso("Por favor, preencha o nome, um e-mail válido e a mensagem.", true);
+        return;
+      }
+
+      guardarRascunho();
+      botao.disabled = true;
+      botao.textContent = "Enviando…";
+
+      const envio = document.createElement("form");
+      envio.method = "post";
+      envio.action = ENDERECO_FORMULARIO;
+      envio.acceptCharset = "UTF-8";
+      envio.style.display = "none";
+      Object.entries(dados).forEach(([nome, valor]) => {
+        const campo = document.createElement("textarea");
+        campo.name = nome;
+        campo.value = valor;
+        envio.append(campo);
+      });
+      document.body.append(envio);
+      envio.submit();
     });
   }
 
