@@ -7,9 +7,8 @@ bloqueiam acessos automáticos vindos de fora do Brasil.
 
 import json
 import re
+import subprocess
 import time
-import urllib.error
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
@@ -22,20 +21,21 @@ AGENTE = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)
 
 
 def consultar(url, tentativas=3):
-    """Devolve (código HTTP ou None, detalhe)."""
-    resposta = (None, "sem tentativa")
+    """Devolve (código HTTP ou None, detalhe). O curl garante o limite total de tempo por tentativa."""
+    codigo, detalhe = None, "sem tentativa"
     for tentativa in range(tentativas):
         if tentativa:
             time.sleep(5)
-        try:
-            pedido = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept-Language": "pt-BR"})
-            with urllib.request.urlopen(pedido, timeout=15) as r:
-                return r.status, r.geturl()
-        except urllib.error.HTTPError as erro:
-            resposta = (erro.code, str(erro.reason))
-        except Exception as erro:  # rede, certificado ou tempo esgotado
-            resposta = (None, f"{type(erro).__name__}: {erro}")
-    return resposta
+        r = subprocess.run(
+            ["curl", "-sSL", "-o", "/dev/null", "--max-time", "20", "-A", AGENTE,
+             "-H", "Accept-Language: pt-BR", "-w", "%{http_code} %{url_effective}", url],
+            capture_output=True, text=True)
+        numero, _, final = r.stdout.partition(" ")
+        codigo = int(numero or 0) or None
+        detalhe = final if r.returncode == 0 else r.stderr.strip()
+        if codigo == 200:
+            break
+    return codigo, detalhe
 
 
 def main():
