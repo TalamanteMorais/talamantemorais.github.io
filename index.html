@@ -256,33 +256,26 @@ Atuação consultiva e preventiva em demandas cíveis e empresariais, com enfoqu
 <section id="contato">
   <h2>Contato</h2>
   <div id="mensagem-sucesso" role="status" aria-live="polite" aria-atomic="true">
-Mensagem enviada com sucesso. O recebimento da mensagem não caracteriza contratação ou início de atendimento jurídico.
   </div>
 
-  <form id="contato-form" method="post" accept-charset="UTF-8" action="https://script.google.com/macros/s/AKfycbwPSQbUMh-HPMJrzPQzOQVZ_c-tq1Jjw2xxqpqRosbi4uzltd2SfoL_OPip7mv8rNAG/exec">
+  <form id="contato-form" method="get" accept-charset="UTF-8" action="https://wa.me/556296318340">
     <label for="nome">Nome completo</label>
-    <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required aria-label="Nome completo">
+    <input type="text" id="nome" placeholder="Seu nome" autocomplete="name" required aria-label="Nome completo">
 
-    <label for="email">E-mail</label>
-    <input type="email" id="email" name="email" placeholder="Seu e-mail" autocomplete="email" required aria-label="E-mail">
+    <label for="email">E-mail (opcional)</label>
+    <input type="email" id="email" placeholder="Seu e-mail" autocomplete="email" aria-label="E-mail (opcional)">
 
     <label for="mensagem">Mensagem</label>
 
-<textarea id="mensagem" name="mensagem" placeholder="Descreva sua solicitação de forma objetiva" required aria-label="Mensagem" rows="5"></textarea>
-    <input type="text" name="honeypot" autocomplete="off" tabindex="-1" aria-hidden="true">
-    <input type="hidden" name="g-recaptcha-response" id="g-recaptcha-response">
+<textarea id="mensagem" name="text" placeholder="Descreva sua solicitação de forma objetiva" required aria-label="Mensagem" rows="5"></textarea>
 
-    <button type="submit" class="main-btn">Enviar</button>
+    <button type="submit" class="main-btn">Enviar pelo WhatsApp</button>
 
     <p class="form-privacidade">
       Ao enviar, você concorda com o tratamento dos dados informados, conforme a
       <a href="privacidade.html" rel="noopener">Política de Privacidade</a>.
     </p>
-    <p class="recaptcha-disclosure">
-      Este site é protegido pelo reCAPTCHA e aplicam-se a
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>
-      e os <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço</a> do Google.
-    </p>
+    <p class="recaptcha-disclosure">O WhatsApp abre com a mensagem pronta, e o envio é concluído por você. O contato não caracteriza contratação nem início de atendimento jurídico.</p>
   </form>
     <p><strong>WhatsApp:</strong> (62) 99631-8340 <a class="whatsapp-inline-btn" href="https://wa.me/556296318340" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp"></a></p>
 
@@ -334,12 +327,10 @@ Mensagem enviada com sucesso. O recebimento da mensagem não caracteriza contrat
   WhatsApp
 </a>
 
-<!-- reCAPTCHA v3: carregado por arquivo externo (compatível com a CSP) -->
-<script src="recaptcha-loader.js" defer></script>
 
 <!-- SCRIPTS FINAIS E FUNCIONALIDADES COMPLEMENTARES -->
 
-<script src="scripts.js?v=20261222-01" defer></script>
+<script src="scripts.js?v=20261222-02" defer></script>
 
 </body>
 </html>

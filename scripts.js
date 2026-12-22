@@ -266,146 +266,43 @@ document.addEventListener("DOMContentLoaded", function () {
 
   atualizarTransform();
 
-  /* ======================== FORMULÁRIO + reCAPTCHA ======================== */
+  /* ======================== FORMULÁRIO → WHATSAPP ======================== */
+  /* O site não recebe nem guarda a mensagem: ela é aberta no WhatsApp do visitante, que conclui o envio. */
   const form = document.getElementById("contato-form");
 
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
 
-      const nomeEl = document.getElementById("nome");
-      const emailEl = document.getElementById("email");
-      const mensagemEl = document.getElementById("mensagem");
-      const botao = form.querySelector("button[type='submit']");
-      const mensagemSucesso = document.getElementById("mensagem-sucesso");
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+      const aviso = document.getElementById("mensagem-sucesso");
 
-      const exibirMensagem = (texto, sucesso = false) => {
-        if (mensagemSucesso) {
-          mensagemSucesso.classList.toggle("mensagem-erro", !sucesso);
-          mensagemSucesso.style.display = "block";
-          mensagemSucesso.innerText = texto;
-
-          setTimeout(() => {
-            mensagemSucesso.style.display = "none";
-            mensagemSucesso.innerText = "";
-          }, sucesso ? 5000 : 12000);
-        } else {
-          alert(texto);
-        }
+      const exibirAviso = (texto, erro) => {
+        aviso.classList.toggle("mensagem-erro", erro);
+        aviso.style.display = "block";
+        aviso.textContent = texto;
       };
 
-      if (!nomeEl || !emailEl || !mensagemEl || !botao) {
-        console.error("Formulário: campos obrigatórios ou botão submit não encontrados.");
-        exibirMensagem("Não foi possível enviar no momento. Atualize a página e tente novamente.");
+      if (!nome || !mensagem) {
+        exibirAviso("Por favor, preencha o nome e a mensagem.", true);
         return;
       }
 
-      const nome = nomeEl.value.trim();
-      const email = emailEl.value.trim();
-      const mensagem = mensagemEl.value.trim();
-      const honeypot = form.querySelector('input[name="honeypot"]');
+      const texto = ["Contato pelo site", `Nome: ${nome}`, email && `E-mail: ${email}`, mensagem]
+        .filter(Boolean)
+        .join("\n");
 
-      if (!nome || !email || !mensagem) {
-        exibirMensagem("Por favor, preencha todos os campos obrigatórios.");
-        return;
-      }
+      const link = document.createElement("a");
+      link.href = `${form.action}?text=${encodeURIComponent(texto)}`;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "abra a conversa por aqui";
 
-      if (document.documentElement.dataset.recaptchaMode === "preview") {
-        exibirMensagem("Formulário em modo de demonstração. O envio seguro estará disponível no domínio oficial.");
-        return;
-      }
-
-      if (honeypot && honeypot.value) {
-        return;
-      }
-
-      botao.disabled = true;
-      botao.innerText = "Enviando...";
-
-      const tokenField = document.getElementById("g-recaptcha-response");
-      if (!tokenField) {
-        console.error("reCAPTCHA: campo hidden g-recaptcha-response não encontrado.");
-        exibirMensagem("Erro ao carregar o reCAPTCHA. Atualize a página e tente novamente.");
-        botao.innerText = "Enviar";
-        botao.disabled = false;
-        return;
-      }
-
-      const siteKey = "6Le9GV4tAAAAALT45f4nGs-Tege1DmQbvlK3xiiS";
-
-      const falhaRecaptcha = () => {
-        console.error("reCAPTCHA: grecaptcha não definido.");
-        exibirMensagem("Erro ao validar o reCAPTCHA. Atualize a página e tente novamente.");
-        botao.innerText = "Enviar";
-        botao.disabled = false;
-      };
-
-      const executarRecaptcha = () => {
-        grecaptcha.ready(function () {
-          grecaptcha.execute(siteKey, { action: "contato" }).then(function (token) {
-            tokenField.value = token;
-            const formData = new FormData(form);
-            formData.set("g-recaptcha-response", token);
-
-            fetch(form.action, {
-              method: "POST",
-              body: formData,
-              redirect: "follow"
-            })
-              .then((res) => {
-                if (!res.ok) throw new Error("HTTP " + res.status);
-                return res.json();
-              })
-              .then((data) => {
-                if (!data || data.status !== "ok") {
-                  throw new Error("Resposta negativa do servidor");
-                }
-                exibirMensagem("Mensagem enviada. Em breve retornaremos.", true);
-                form.reset();
-              })
-              .catch((error) => {
-                console.error("Envio do formulário: erro:", error);
-                exibirMensagem("Não foi possível confirmar o recebimento. Seus dados foram preservados; tente novamente ou utilize o WhatsApp.");
-              })
-              .finally(() => {
-                botao.innerText = "Enviar";
-                botao.disabled = false;
-              });
-          });
-        });
-      };
-
-      const carregarRecaptchaSeNecessario = (onReady) => {
-        if (typeof grecaptcha !== "undefined" && grecaptcha && typeof grecaptcha.ready === "function") {
-          onReady();
-          return;
-        }
-
-        const existing =
-          document.querySelector('script[data-recaptcha-v3="1"]') ||
-          document.querySelector('script[src*="recaptcha/api.js?render="]');
-
-        const esperarGrecaptcha = (tentativasRestantes) => {
-          if (typeof grecaptcha !== "undefined" && grecaptcha && typeof grecaptcha.ready === "function") {
-            onReady();
-            return;
-          }
-          if (tentativasRestantes <= 0) {
-            falhaRecaptcha();
-            return;
-          }
-          setTimeout(() => esperarGrecaptcha(tentativasRestantes - 1), 100);
-        };
-
-        if (existing) {
-          esperarGrecaptcha(60);
-          return;
-        }
-
-        falhaRecaptcha();
-      };
-
-      carregarRecaptchaSeNecessario(executarRecaptcha);
+      exibirAviso("Para concluir, envie a mensagem no WhatsApp. Se ele não abrir, ", false);
+      aviso.append(link, ".");
+      link.click();
     });
   }
 
