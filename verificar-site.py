@@ -1,10 +1,11 @@
-"""Vigia semanal do site: páginas próprias, links das consultas oficiais e atualização das publicações.
+"""Vigia semanal do site: páginas próprias, links oficiais (consultas e biblioteca) e atualização das publicações.
 
 Só é tratado como falha o que exige correção: página própria fora do ar, link inexistente (404/410)
 ou publicações paradas. Recusas e demoras de órgãos públicos ficam apenas no registro, porque muitos
 bloqueiam acessos automáticos vindos de fora do Brasil.
 """
 
+import html
 import json
 import re
 import subprocess
@@ -50,14 +51,18 @@ def main():
         if codigo != 200:
             falhas.append(f"Página do site com problema: {SITE + nome} ({codigo or detalhe})")
 
-    html = Path("consultas-oficiais.html").read_text(encoding="utf-8")
-    links = re.findall(r'<li><a href="(https?://[^"]+)"', html)
+    links = {}
+    for pagina, nome in (("consultas-oficiais.html", "Consultas Oficiais"),
+                         ("conteudos-Legislacao-e-Jurisprudencia.html", "Legislação e Jurisprudência")):
+        texto = Path(pagina).read_text(encoding="utf-8")
+        for url in re.findall(r'<li>\s*<a[^>]*?href="(https?://[^"]+)"', texto):
+            links.setdefault(html.unescape(url), nome)
     with ThreadPoolExecutor(6) as grupo:
         respostas = list(grupo.map(lambda u: consultar(u, tentativas=2), links))
     for url, (codigo, detalhe) in zip(links, respostas):
         print(f"link  {codigo}  {url}  {detalhe}")
         if codigo in (404, 410):
-            falhas.append(f"Link inexistente em Consultas Oficiais: {url}")
+            falhas.append(f"Link inexistente em {links[url]}: {url}")
         elif codigo != 200:
             avisos.append(f"{url} ({codigo or detalhe})")
 
