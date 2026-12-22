@@ -29,9 +29,10 @@ jobs:
         run: python verificar-site.py
 
       # Havendo falha, abre um único aviso atribuído ao dono do repositório; o GitHub envia o e-mail.
+      # Em envio de alteração só há registro, porque a página nova pode ainda estar sendo publicada.
       # Quando tudo volta ao normal, o aviso é encerrado sozinho.
       - name: Avisar ou encerrar aviso
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
