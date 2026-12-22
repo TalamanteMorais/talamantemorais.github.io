@@ -1,0 +1,50 @@
+name: Vigia do site
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 11 * * 1"
+  push:
+    paths:
+      - consultas-oficiais.html
+      - verificar-site.py
+      - .github/workflows/vigia-do-site.yml
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verificar páginas, links e publicações
+        run: python verificar-site.py
+
+      # Havendo falha, abre um único aviso atribuído ao dono do repositório; o GitHub envia o e-mail.
+      # Quando tudo volta ao normal, o aviso é encerrado sozinho.
+      - name: Avisar ou encerrar aviso
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DONO: ${{ github.repository_owner }}
+        run: |
+          titulo="Vigia do site: há algo para corrigir"
+          aberto=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
+          if [ -s relatorio-vigia.md ]; then
+            if [ -n "$aberto" ]; then
+              gh issue comment "$aberto" --body-file relatorio-vigia.md
+            else
+              gh issue create --title "$titulo" --body-file relatorio-vigia.md --assignee "$DONO"
+            fi
+          elif [ -n "$aberto" ]; then
+            gh issue close "$aberto" --comment "Tudo voltou ao normal."
+          fi

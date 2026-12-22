@@ -1368,3 +1368,106 @@ footer{
     width: 136px;
   }
 }
+
+/* ======================== PÁGINA INICIAL: NOVIDADES E AJUSTES ======================== */
+.conteudo-card-titulo{
+  max-width: calc(100% - 3.9rem);
+}
+
+.novidades{
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.novidades[hidden]{ display: none; }
+
+.novidades-titulo{
+  margin: 0 0 1rem;
+  color: var(--vl-navy);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.48rem;
+}
+
+.novidades-lista{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.novidades-lista li{ margin: 0; }
+
+.novidades-lista a{
+  display: block;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  border: 1px solid #d4e0e9;
+  border-radius: 14px;
+  background: #f7fafd;
+  color: #23415c;
+  text-decoration: none;
+}
+
+.novidades-lista a:hover,
+.novidades-lista a:focus-visible{
+  border-color: #1675be;
+  background: #fff;
+}
+
+.novidades-meta{
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-bottom: .45rem;
+  color: #52687c;
+  font-size: .82rem;
+}
+
+.novidades-meta strong{ color: #11599a; }
+
+.novidades-texto{
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  font-size: .94rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.conteudos-acoes{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .8rem;
+  margin-top: 1.5rem;
+}
+
+.conteudos-acoes .cta-btn{ margin: 0; }
+
+#contato-form{ grid-row: 2 / span 4; }
+
+.contato-email a{
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px){
+  .novidades-lista{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px){
+  .novidades{ margin-top: 1.4rem; }
+  .novidades-lista{ grid-template-columns: 1fr; gap: .7rem; }
+  .conteudos-acoes .cta-btn{ width: 100%; }
+
+  /* O botão flutuante se recolhe durante a leitura e volta ao rolar para cima. */
+  body.whatsapp-recolhido .whatsapp-button:not(:focus-visible){
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+  }
+}

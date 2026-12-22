@@ -47,9 +47,9 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <!-- FONTES, ESTILOS E RECURSOS VISUAIS -->
-  <link rel="stylesheet" href="main.css?v=20261222-02">
-  <link rel="stylesheet" href="visual-law.css?v=20261222-02">
-  <link rel="stylesheet" href="responsive-mobile.css?v=20261222-02">
+  <link rel="stylesheet" href="main.css?v=20261222-05">
+  <link rel="stylesheet" href="visual-law.css?v=20261222-05">
+  <link rel="stylesheet" href="responsive-mobile.css?v=20261222-05">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKCPTG7K1T"></script>
   <script src="gtag-init.js" defer></script>
@@ -60,6 +60,69 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
+  <!-- Dados estruturados para buscadores -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://talamante-adv.com.br/#site",
+   "url": "https://talamante-adv.com.br/",
+   "name": "Talamante Morais",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://talamante-adv.com.br/#escritorio"
+   }
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://talamante-adv.com.br/#escritorio",
+   "name": "Talamante Morais – Advocacia Pública Municipal",
+   "url": "https://talamante-adv.com.br/",
+   "image": "https://talamante-adv.com.br/img/og-card.png",
+   "logo": "https://talamante-adv.com.br/android-chrome-512x512.png",
+   "telephone": "+55 62 99631-8340",
+   "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "GO",
+    "addressCountry": "BR"
+   },
+   "founder": {
+    "@id": "https://talamante-adv.com.br/#advogado"
+   },
+   "knowsAbout": [
+    "Direito Público Municipal",
+    "Direito Administrativo",
+    "Licitações e contratos administrativos",
+    "Terceiro Setor"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://talamante-adv.com.br/#advogado",
+   "name": "Talamante Rodrigues de Morais Neto",
+   "jobTitle": "Advogado",
+   "url": "https://talamante-adv.com.br/sobre-nos.html",
+   "image": "https://talamante-adv.com.br/img/foto-talamante-institucional.webp",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "OAB/GO",
+    "value": "25.267"
+   },
+   "worksFor": {
+    "@id": "https://talamante-adv.com.br/#escritorio"
+   },
+   "sameAs": [
+    "https://lattes.cnpq.br/1142865105467699",
+    "https://www.instagram.com/talamantemorais/",
+    "https://www.linkedin.com/in/talamante-morais-a51535221/",
+    "https://www.youtube.com/@talamantemorais"
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 
 <!-- CABEÇALHO INSTITUCIONAL: IDENTIDADE VISUAL E MARCA -->
@@ -251,6 +314,17 @@ Atuação consultiva e preventiva em demandas cíveis e empresariais, com enfoqu
       <span class="conteudo-card-acao" aria-hidden="true">Acessar</span>
     </a>
   </div>
+
+  <!-- Novidades: preenchidas por scripts.js a partir de links-publicacoes.json (atualização diária) -->
+  <div class="novidades" id="novidades" data-json="/links-publicacoes.json" hidden>
+    <h3 class="novidades-titulo">Novidades dos órgãos oficiais</h3>
+    <ul class="novidades-lista"></ul>
+  </div>
+
+  <div class="conteudos-acoes">
+    <a class="cta-btn" href="publicacoes-juridicas.html">Pesquisar publicações</a>
+    <a class="cta-btn" href="consultas-oficiais.html">Consultas oficiais</a>
+  </div>
 </section>
 
 <section id="contato">
@@ -279,6 +353,7 @@ Atuação consultiva e preventiva em demandas cíveis e empresariais, com enfoqu
     <p class="form-aviso">O contato não caracteriza contratação nem início de atendimento jurídico.</p>
   </form>
     <p><strong>WhatsApp:</strong> (62) 99631-8340 <a class="whatsapp-inline-btn" href="https://wa.me/556296318340" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp"></a></p>
+    <p class="contato-email"><strong>E-mail:</strong> <a href="mailto:contato@talamante-adv.com.br">contato@talamante-adv.com.br</a></p>
 
 <ul>
   <li><a href="https://www.instagram.com/talamantemorais/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
@@ -330,7 +405,7 @@ Atuação consultiva e preventiva em demandas cíveis e empresariais, com enfoqu
 
 <!-- SCRIPTS FINAIS E FUNCIONALIDADES COMPLEMENTARES -->
 
-<script src="scripts.js?v=20261222-03" defer></script>
+<script src="scripts.js?v=20261222-05" defer></script>
 
 </body>
 </html>

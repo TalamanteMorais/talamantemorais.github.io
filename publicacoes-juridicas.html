@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="main.css?v=20261222-02" />
+  <link rel="stylesheet" href="main.css?v=20261222-05" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKCPTG7K1T"></script>
   <script src="gtag-init.js" defer></script>
 </head>
@@ -49,6 +49,11 @@
     <p class="service-desc">
       As publicações jurídicas são organizadas em repositório institucional, abrangendo artigos, notas técnicas, entrevistas e registros de atuação pública. Abaixo seguem os acessos diretos aos conteúdos e pastas correspondentes.
     </p>
+    <div class="busca-publicacoes" id="busca-publicacoes" role="search" hidden>
+      <label for="busca-publicacoes-campo">Pesquisar nas publicações</label>
+      <input type="search" id="busca-publicacoes-campo" placeholder="Ex.: pregão, credenciamento, obra" autocomplete="off">
+      <p id="busca-publicacoes-resultado" role="status" aria-live="polite"></p>
+    </div>
     <div class="publicacoes-orgaos-grid">
 
 
@@ -128,6 +133,7 @@
   </section>
 
   <section class="page-actions">
+    <a class="cta-btn" href="consultas-oficiais.html">Consultas oficiais</a>
     <a class="cta-btn" href="index.html#publicacoes">Voltar aos Conteúdos Jurídicos</a>
     <a class="cta-btn" href="index.html">Voltar ao site</a>
   </section>
@@ -136,6 +142,6 @@
   <a href="privacidade.html" class="footer-link">Privacidade</a>
   &copy; <span id="ano"></span> Talamante Morais – Todos os direitos reservados.
 </footer>
-<script src="scripts.js?v=20261222-01" defer></script>
+<script src="scripts.js?v=20261222-05" defer></script>
 </body>
 </html>

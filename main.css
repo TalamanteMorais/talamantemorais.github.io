@@ -642,7 +642,7 @@ footer{
   background: #223b53;
   color: #ffffff;
   text-align: center;
-  padding: clamp(0.8rem, 2vw, 1.2rem) 0;
+  padding: clamp(0.8rem, 2vw, 1.2rem) clamp(1rem, 4vw, 3rem);
   font-size: clamp(0.9rem, 1.8vw, 1rem);
   font-family: 'Inter', sans-serif;
   box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
@@ -1832,4 +1832,54 @@ body.cookie-ativo .whatsapp-button{
     bottom: 168px;
   }
   .main-nav{ gap:.35rem; }
+}
+
+/* ======================== 28. BUSCA NAS PUBLICAÇÕES E CONSULTAS OFICIAIS ======================== */
+.busca-publicacoes{ margin-top: 1.2rem; }
+.busca-publicacoes[hidden]{ display: none; }
+
+.busca-publicacoes label{
+  display: block;
+  margin-bottom: .4rem;
+  color: #0f2743;
+  font-weight: 700;
+}
+
+.busca-publicacoes input{
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: .7rem .9rem;
+  border: 1px solid #9fb3c5;
+  border-radius: 12px;
+  background: #fff;
+  color: #0f2743;
+  font: inherit;
+  font-size: 16px;
+}
+
+.busca-publicacoes input:focus-visible{
+  outline: 2px solid #1864ab;
+  outline-offset: 2px;
+}
+
+.busca-publicacoes p{
+  min-height: 1.4em;
+  margin: .5rem 0 0;
+  font-size: .92rem;
+}
+
+.publicacoes-orgao li[hidden]{ display: none; }
+
+.publicacoes-orgao h2{
+  margin: 0 0 .8rem;
+  color: #0f2743;
+  font-size: 1.17rem;
+  line-height: 1.2;
+}
+
+.consultas-lista span{
+  display: block;
+  margin-top: .15rem;
+  font-size: .9rem;
 }

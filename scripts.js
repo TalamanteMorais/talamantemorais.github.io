@@ -47,6 +47,70 @@ document.addEventListener("DOMContentLoaded", function () {
     footerObserver.observe(pageFooter);
   }
 
+  /* No celular, o botão do WhatsApp se recolhe durante a leitura e reaparece ao rolar para cima. */
+  if (document.querySelector(".whatsapp-button")) {
+    let posicaoAnterior = window.scrollY;
+    const recolher = (sim) => document.body.classList.toggle("whatsapp-recolhido", sim);
+    recolher(true);
+    window.addEventListener("scroll", () => {
+      const posicao = window.scrollY;
+      if (posicao < 300) recolher(true);
+      else if (Math.abs(posicao - posicaoAnterior) < 8) return;
+      else recolher(posicao > posicaoAnterior);
+      posicaoAnterior = posicao;
+    }, { passive: true });
+  }
+
+  /* ======================== NOVIDADES NA PÁGINA INICIAL ======================== */
+  /* Mostra o item mais recente de cada órgão; sem dados, o bloco permanece oculto. */
+  const novidades = document.getElementById("novidades");
+
+  if (novidades) {
+    fetch(novidades.dataset.json, { cache: "no-store", credentials: "omit" })
+      .then((res) => {
+        if (!res.ok) throw new Error("Falha ao carregar novidades.");
+        return res.json();
+      })
+      .then((links) => {
+        const orgaos = new Set();
+        const recentes = links
+          .filter((i) => i && i.source !== "MANUAL" && typeof i.title === "string" &&
+            /^https?:\/\//i.test(i.url) && /^\d{4}-\d{2}-\d{2}$/.test(i.published_at))
+          .sort((a, b) => b.published_at.localeCompare(a.published_at))
+          .filter((i) => !orgaos.has(i.source) && orgaos.add(i.source))
+          .slice(0, 6);
+        if (!recentes.length) return;
+
+        const lista = novidades.querySelector(".novidades-lista");
+        recentes.forEach((item) => {
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          const meta = document.createElement("span");
+          const orgao = document.createElement("strong");
+          const data = document.createElement("time");
+          const texto = document.createElement("span");
+          const prefixo = `${item.source} - `;
+
+          a.href = item.url;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          meta.className = "novidades-meta";
+          orgao.textContent = item.source;
+          data.dateTime = item.published_at;
+          data.textContent = item.published_at.split("-").reverse().join("/");
+          texto.className = "novidades-texto";
+          texto.textContent = item.title.startsWith(prefixo) ? item.title.slice(prefixo.length) : item.title;
+
+          meta.append(orgao, data);
+          a.append(meta, texto);
+          li.append(a);
+          lista.append(li);
+        });
+        novidades.hidden = false;
+      })
+      .catch((err) => console.error(err));
+  }
+
 
   /* ======================== VÍDEO INSTITUCIONAL (ARQUIVO LOCAL) ======================== */
   /* Exibição por play do usuário via <video>, sem autoplay e sem integração automática com YouTube */
@@ -383,6 +447,51 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const listasPublicacoes = Object.entries(gruposPublicacoes).filter(([, el]) => el);
 
+  /* Pesquisa por palavras, sem distinguir acentos nem maiúsculas. */
+  const ativarBuscaPublicacoes = (visiveis, aplicarRolagem) => {
+    const caixa = document.getElementById("busca-publicacoes");
+    if (!caixa) return;
+
+    const campo = document.getElementById("busca-publicacoes-campo");
+    const resultado = document.getElementById("busca-publicacoes-resultado");
+    const normalizar = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const grupos = listasPublicacoes
+      .map(([orgao, lista]) => ({ orgao, lista, bloco: lista.closest(".publicacoes-orgao") }))
+      .filter(({ bloco }) => bloco && !bloco.hidden)
+      .map((g) => ({
+        ...g,
+        itens: [...g.lista.children].map((li) => ({ li, texto: normalizar(li.textContent) }))
+      }));
+
+    campo.addEventListener("input", () => {
+      const termos = normalizar(campo.value).split(/\s+/).filter(Boolean);
+      let total = 0;
+
+      grupos.forEach(({ orgao, lista, bloco, itens }) => {
+        let achados = 0;
+        itens.forEach(({ li, texto }) => {
+          li.hidden = !termos.every((t) => texto.includes(t));
+          if (!li.hidden) achados += 1;
+        });
+        total += achados;
+        bloco.hidden = achados === 0;
+        lista.scrollTop = 0;
+        if (termos.length) {
+          lista.style.maxHeight = "";
+          lista.style.overflowY = "";
+        } else {
+          aplicarRolagem(lista, visiveis[orgao] || 10);
+        }
+      });
+
+      if (!termos.length) resultado.textContent = "";
+      else if (!total) resultado.textContent = "Nenhuma publicação encontrada. Tente outra palavra.";
+      else resultado.textContent = total === 1 ? "1 publicação encontrada." : `${total} publicações encontradas.`;
+    });
+
+    caixa.hidden = false;
+  };
+
   const existeModoPorOrgao = listasPublicacoes.length > 0;
   const existeModoLegado = !!listaPublicacoesLegada;
 
@@ -577,6 +686,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
             requestAnimationFrame(() => aplicarRolagemInterna(listaEl, itensVisiveis));
           });
+
+          ativarBuscaPublicacoes(ITENS_VISIVEIS_POR_ORGAO, aplicarRolagemInterna);
         }
 
         if (existeModoLegado) {
