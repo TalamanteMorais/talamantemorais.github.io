@@ -1,11 +1,13 @@
 import json
 import re
+import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from html import unescape
+from itertools import zip_longest
 from pathlib import Path
 from typing import Iterable
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
@@ -306,6 +308,18 @@ def fetch_json(url: str) -> dict | list:
     with urlopen(req, timeout=TIMEOUT) as response:
         charset = response.headers.get_content_charset() or "utf-8"
         return json.loads(response.read().decode(charset, errors="replace"))
+
+
+def fetch_json_com_repeticao(url: str, tentativas: int = 3) -> dict | list | None:
+    """Repete a consulta quando o serviço falha e registra o motivo no log."""
+    for tentativa in range(1, tentativas + 1):
+        try:
+            return fetch_json(url)
+        except Exception as erro:
+            print(f"Consulta falhou ({tentativa}/{tentativas}): {url} | {type(erro).__name__}: {erro}")
+            if tentativa < tentativas:
+                time.sleep(10 * tentativa)
+    return None
 
 
 def limpar_texto(texto: str) -> str:
@@ -695,6 +709,7 @@ def normalizar_busca(texto: str) -> str:
             "û": "u",
             "ü": "u",
             "ç": "c",
+            "ñ": "n",
         }
     )
     return texto.translate(substituicoes)
@@ -790,6 +805,8 @@ def dentro_do_tema(item: LinkItem) -> bool:
     if item.source in FONTES_SEM_FILTRO_DE_TEMA:
         return True
     titulo = normalizar_busca(re.sub(r"^[A-Z-]+ - ", "", item.title))
+    # O nome do próprio tribunal contém "contas do" e não pode, sozinho, valer como tema.
+    titulo = re.sub(r"tribunal de contas (?:do estado|dos municipios)(?: d[eoa] [a-z ]+$)?", "", titulo)
     return bool(TERMOS_TEMA.search(titulo)) and not TERMOS_FORA_DO_TEMA.search(titulo)
 
 
@@ -1018,15 +1035,15 @@ def normalizar_lista(itens: Iterable[LinkItem]) -> list[LinkItem]:
     for orgao in ("TCU", "STJ", "TCE-SP", "TCE-MG", "TCE-SC", "TCE-PE", "PNCP", "TCM-BA", "TCM-GO"):
 
         itens_orgao = por_orgao[orgao]
-        itens_orgao.sort(
-            key=lambda item: (
-                pontuar_item(item),
-                parse_data(item.published_at) or datetime.min.replace(tzinfo=timezone.utc),
-            ),
-            reverse=True,
-        )
-        if orgao == "PNCP":
-            itens_orgao.sort(key=lambda item: item.published_at, reverse=True)
+        # O PNCP já chega com as modalidades alternadas, e a ordem deve ser mantida.
+        if orgao != "PNCP":
+            itens_orgao.sort(
+                key=lambda item: (
+                    pontuar_item(item),
+                    parse_data(item.published_at) or datetime.min.replace(tzinfo=timezone.utc),
+                ),
+                reverse=True,
+            )
         limite = LIMITE_AUTOMATICO_POR_ORGAO.get(orgao, 10)
         resultado.extend(itens_orgao[:limite])
 
@@ -1371,11 +1388,26 @@ def coletar_stj_jurisprudencia() -> list[LinkItem]:
     return resultados
 
 
+def url_edital_pncp(numero_controle: str) -> str:
+    """Converte 00000000000000-1-000123/2026 no endereço .../editais/00000000000000/2026/123."""
+    partes = re.fullmatch(r"(\d{14})-\d+-(\d+)/(\d{4})", numero_controle)
+    if not partes:
+        return ""
+    cnpj, sequencial, ano = partes.groups()
+    return f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{int(sequencial)}"
+
+
+def intercalar(listas: list[list[LinkItem]]) -> list[LinkItem]:
+    """Alterna um item de cada lista, para nenhuma modalidade ocupar todas as vagas."""
+    return [item for grupo in zip_longest(*listas) for item in grupo if item is not None]
+
+
 def coletar_pncp_contratacoes() -> list[LinkItem]:
-    resultados: list[LinkItem] = []
+    por_modalidade: list[list[LinkItem]] = []
     data_inicial, data_final = data_pncp_param(DIAS_BUSCA_PNCP)
 
     for modalidade in PNCP_MODALIDADES:
+        resultados: list[LinkItem] = []
         pagina = 1
         paginas_processadas = 0
         registros_lidos = 0
@@ -1394,11 +1426,7 @@ def coletar_pncp_contratacoes() -> list[LinkItem]:
                 f"&tamanhoPagina=50"
             )
 
-            try:
-                payload = fetch_json(url)
-            except Exception:
-                break
-
+            payload = fetch_json_com_repeticao(url)
             if not isinstance(payload, dict):
                 break
 
@@ -1427,9 +1455,7 @@ def coletar_pncp_contratacoes() -> list[LinkItem]:
                 amparo_nome = str(amparo.get("nome", "")).strip() if isinstance(amparo, dict) else ""
                 amparo_descricao = str(amparo.get("descricao", "")).strip() if isinstance(amparo, dict) else ""
 
-                url_origem = link_sistema_origem
-                if not url_origem and numero_controle:
-                    url_origem = f"https://pncp.gov.br/app/editais/{numero_controle}"
+                url_origem = url_edital_pncp(numero_controle) or link_sistema_origem
 
                 if not titulo_base or not url_origem or not data_publicacao:
                     descartados_sem_url += 1
@@ -1479,9 +1505,11 @@ def coletar_pncp_contratacoes() -> list[LinkItem]:
             f"fora_janela={descartados_fora_janela}, "
             f"sem_url={descartados_sem_url}, "
             f"sem_relevancia={descartados_sem_relevancia}, "
-            f"aceitos={len([item for item in resultados if item.source == 'PNCP'])}"
+            f"aceitos={len(resultados)}"
         )
-    return resultados
+        resultados.sort(key=lambda item: item.published_at, reverse=True)
+        por_modalidade.append(resultados)
+    return intercalar(por_modalidade)
 def coletar_rss_tcm_ba() -> list[LinkItem]:
     resultados: list[LinkItem] = []
     urls_processadas: set[str] = set()
@@ -1606,15 +1634,12 @@ def coletar_tcm_go() -> list[LinkItem]:
     for termo in TCM_GO_TERMOS:
         url = (
             f"{TCM_GO_POSTS_API}"
-            f"?search={termo}"
+            f"?search={quote(termo)}"
             f"&per_page=20"
             f"&_fields=date,link,title,excerpt"
         )
 
-        try:
-            payload = fetch_json(url)
-        except Exception:
-            continue
+        payload = fetch_json_com_repeticao(url, tentativas=1)
 
         if not isinstance(payload, list):
             continue
