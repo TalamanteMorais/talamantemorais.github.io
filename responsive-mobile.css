@@ -142,8 +142,7 @@
     display: grid;
   }
 
-  .main-nav a,
-  .main-nav .nav-access-btn{
+  .main-nav a{
     width: 100%;
     max-width: none;
     min-height: 42px;
@@ -158,14 +157,6 @@
 
   .main-nav a{
     color: #082b4d;
-  }
-
-  .main-nav .nav-access-btn{
-    justify-content: center;
-    border-color: #082b4d;
-    background: #082b4d;
-    color: #fff;
-    text-align: center;
   }
 
   /* Apresentação do profissional */
@@ -529,24 +520,8 @@
     padding: .55rem .8rem;
   }
 
-  /* Modais */
-  .access-backdrop{
-    padding: .65rem;
-  }
 
-  .access-modal{
-    width: calc(100vw - 1.3rem);
-    max-height: calc(100dvh - 1.3rem);
-    padding: 1.2rem;
-    border-radius: 17px;
-  }
-
-  .access-close{
-    top: .55rem;
-    right: .55rem;
-  }
-
-  /* Rodapé, WhatsApp e reCAPTCHA sem sobreposição. */
+  /* Rodapé e WhatsApp sem sobreposição. */
   footer{
     padding: 1.15rem 1rem calc(1.35rem + env(safe-area-inset-bottom));
     font-size: .84rem;
@@ -584,13 +559,6 @@
 
   body.cookie-ativo .whatsapp-button{
     bottom: calc(132px + env(safe-area-inset-bottom));
-  }
-
-  .grecaptcha-badge{
-    left: 4px !important;
-    bottom: calc(4px + env(safe-area-inset-bottom)) !important;
-    transform: scale(.38) !important;
-    opacity: .5 !important;
   }
 }
 
