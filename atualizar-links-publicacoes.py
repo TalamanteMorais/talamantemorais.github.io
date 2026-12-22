@@ -1281,10 +1281,7 @@ def coletar_tcu_acordaos() -> list[LinkItem]:
 
     url = f"{TCU_ACORDAOS_API}?inicio=0&quantidade={TCU_ACORDAOS_QUANTIDADE}"
 
-    try:
-        payload = fetch_json(url)
-    except Exception:
-        return resultados
+    payload = fetch_json_com_repeticao(url)
 
     if not isinstance(payload, list):
         return resultados
@@ -1703,6 +1700,19 @@ def coletar_tcm_go() -> list[LinkItem]:
 
     return resultados
 
+def completar_com_publicados(coletados: list[LinkItem], publicados: list[LinkItem]) -> list[LinkItem]:
+    """Quando um órgão não responde, mantém os itens já publicados dele, dentro do prazo de permanência."""
+    fontes_coletadas = {item.source for item in coletados}
+    mantidos = [
+        item
+        for item in publicados
+        if item.source in LIMITE_AUTOMATICO_POR_ORGAO and item.source not in fontes_coletadas
+    ]
+    if mantidos:
+        print(f"Órgãos sem resposta, mantidos os itens publicados: {sorted({item.source for item in mantidos})}")
+    return [*coletados, *mantidos]
+
+
 def main() -> None:
     manuais = carregar_manuais()
     tcu_acordaos = coletar_tcu_acordaos()
@@ -1727,8 +1737,9 @@ def main() -> None:
 
     print(f"TCM-BA: {len(tcm_ba)}")
     print(f"TCM-GO: {len(tcm_go)}")
+    saida_atual = carregar_saida_atual()
     automaticos = normalizar_lista(
-        [
+        completar_com_publicados([
             *tcu_acordaos,
             *stj_jurisprudencia,
             *tce_sp,
@@ -1738,12 +1749,11 @@ def main() -> None:
             *pncp_contratacoes,
             *tcm_ba,
             *tcm_go,
-        ]
+        ], saida_atual)
     )
 
     print(f"Automáticos após normalização: {len(automaticos)}")
 
-    saida_atual = carregar_saida_atual()
     automaticos_atuais = [
         item for item in saida_atual
         if item.source in LIMITE_AUTOMATICO_POR_ORGAO
