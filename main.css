@@ -1878,6 +1878,11 @@ body.cookie-ativo .whatsapp-button{
   line-height: 1.2;
 }
 
+.consultas-lista a{
+  color: #11599a;
+  font-weight: 600;
+}
+
 .consultas-lista span{
   display: block;
   margin-top: .15rem;

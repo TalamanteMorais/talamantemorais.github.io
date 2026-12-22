@@ -62,7 +62,11 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   /* ======================== NOVIDADES NA PÁGINA INICIAL ======================== */
-  /* Mostra o item mais recente de cada órgão; sem dados, o bloco permanece oculto. */
+  /* Mostra até dois itens recentes por órgão; sem dados, o bloco permanece oculto.
+     Só entram órgãos cuja data é a da publicação: nos demais, a lista traz páginas permanentes
+     com a data da coleta, que não são novidades. */
+  const ORGAOS_COM_DATA_REAL = ["TCU", "STJ", "TCE-SP", "PNCP"];
+  const PAGINA_PERMANENTE = /^(pesquisa d|lei n|boletim de jurisprudência \|)/i;
   const novidades = document.getElementById("novidades");
 
   if (novidades) {
@@ -72,12 +76,13 @@ document.addEventListener("DOMContentLoaded", function () {
         return res.json();
       })
       .then((links) => {
-        const orgaos = new Set();
+        const porOrgao = {};
         const recentes = links
-          .filter((i) => i && i.source !== "MANUAL" && typeof i.title === "string" &&
+          .filter((i) => i && ORGAOS_COM_DATA_REAL.includes(i.source) && typeof i.title === "string" &&
+            !PAGINA_PERMANENTE.test(i.title.replace(`${i.source} - `, "")) &&
             /^https?:\/\//i.test(i.url) && /^\d{4}-\d{2}-\d{2}$/.test(i.published_at))
           .sort((a, b) => b.published_at.localeCompare(a.published_at))
-          .filter((i) => !orgaos.has(i.source) && orgaos.add(i.source))
+          .filter((i) => (porOrgao[i.source] = (porOrgao[i.source] || 0) + 1) <= 2)
           .slice(0, 6);
         if (!recentes.length) return;
 
@@ -447,7 +452,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const listasPublicacoes = Object.entries(gruposPublicacoes).filter(([, el]) => el);
 
-  /* Pesquisa por palavras, sem distinguir acentos nem maiúsculas. */
+  /* Pesquisa por palavras, sem distinguir acentos, maiúsculas nem singular e plural. */
   const ativarBuscaPublicacoes = (visiveis, aplicarRolagem) => {
     const caixa = document.getElementById("busca-publicacoes");
     if (!caixa) return;
@@ -464,7 +469,8 @@ document.addEventListener("DOMContentLoaded", function () {
       }));
 
     campo.addEventListener("input", () => {
-      const termos = normalizar(campo.value).split(/\s+/).filter(Boolean);
+      const termos = normalizar(campo.value).split(/\s+/).filter(Boolean)
+        .map((t) => (t.length > 4 ? t.replace(/(ao|oes|aos|aes|s)$/, "") : t));
       let total = 0;
 
       grupos.forEach(({ orgao, lista, bloco, itens }) => {
@@ -485,7 +491,7 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       if (!termos.length) resultado.textContent = "";
-      else if (!total) resultado.textContent = "Nenhuma publicação encontrada. Tente outra palavra.";
+      else if (!total) resultado.textContent = "Nada encontrado na lista atual. Tente outra palavra ou pesquise nos sistemas em Consultas oficiais.";
       else resultado.textContent = total === 1 ? "1 publicação encontrada." : `${total} publicações encontradas.`;
     });
 

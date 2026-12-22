@@ -10,11 +10,14 @@ import re
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
 SITE = "https://talamante-adv.com.br/"
 DIAS_SEM_NOVIDADE = 15
+# Órgãos em que a data é a da publicação; nos demais é a da coleta e nada indicaria.
+ORGAOS_COM_DATA_REAL = {"TCU", "STJ", "TCE-SP", "PNCP"}
 AGENTE = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 
 
@@ -23,10 +26,10 @@ def consultar(url, tentativas=3):
     resposta = (None, "sem tentativa")
     for tentativa in range(tentativas):
         if tentativa:
-            time.sleep(10)
+            time.sleep(5)
         try:
             pedido = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept-Language": "pt-BR"})
-            with urllib.request.urlopen(pedido, timeout=30) as r:
+            with urllib.request.urlopen(pedido, timeout=15) as r:
                 return r.status, r.geturl()
         except urllib.error.HTTPError as erro:
             resposta = (erro.code, str(erro.reason))
@@ -39,15 +42,19 @@ def main():
     falhas, avisos = [], []
 
     paginas = [p.name for p in sorted(Path(".").glob("*.html"))]
-    for nome in ["", *paginas, "links-publicacoes.json", "sitemap.xml"]:
-        codigo, detalhe = consultar(SITE + nome)
+    nomes = ["", *paginas, "links-publicacoes.json", "sitemap.xml"]
+    with ThreadPoolExecutor(4) as grupo:
+        respostas = list(grupo.map(consultar, [SITE + n for n in nomes]))
+    for nome, (codigo, detalhe) in zip(nomes, respostas):
         print(f"site  {codigo}  {nome or 'página inicial'}")
         if codigo != 200:
             falhas.append(f"Página do site com problema: {SITE + nome} ({codigo or detalhe})")
 
     html = Path("consultas-oficiais.html").read_text(encoding="utf-8")
-    for url in re.findall(r'<li><a href="(https?://[^"]+)"', html):
-        codigo, detalhe = consultar(url, tentativas=2)
+    links = re.findall(r'<li><a href="(https?://[^"]+)"', html)
+    with ThreadPoolExecutor(6) as grupo:
+        respostas = list(grupo.map(lambda u: consultar(u, tentativas=2), links))
+    for url, (codigo, detalhe) in zip(links, respostas):
         print(f"link  {codigo}  {url}  {detalhe}")
         if codigo in (404, 410):
             falhas.append(f"Link inexistente em Consultas Oficiais: {url}")
@@ -55,7 +62,7 @@ def main():
             avisos.append(f"{url} ({codigo or detalhe})")
 
     itens = json.loads(Path("links-publicacoes.json").read_text(encoding="utf-8"))
-    datas = [i["published_at"] for i in itens if i.get("source") != "MANUAL"]
+    datas = [i["published_at"] for i in itens if i.get("source") in ORGAOS_COM_DATA_REAL]
     dias = (date.today() - date.fromisoformat(max(datas))).days if datas else None
     print(f"publicações: {len(itens)} itens; mais recente há {dias} dia(s)")
     if dias is None or dias > DIAS_SEM_NOVIDADE:
