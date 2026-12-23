@@ -88,7 +88,10 @@ TCE_PE_LINKS_INSTITUCIONAIS = (
 
 TCU_ACORDAOS_API = "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos"
 
-TCU_ACORDAOS_QUANTIDADE = 80
+TCU_ACORDAOS_QUANTIDADE = 300
+TCU_ACORDAOS_PAGINAS = 5
+TCU_PAUSA_ENTRE_PAGINAS = 10
+TCU_TAMANHO_EMENTA = 150
 STJ_RSS_JURISPRUDENCIA = "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml"
 PNCP_BASE_URL = "https://pncp.gov.br/api/consulta"
 PNCP_MODALIDADES = (4, 6, 8, 9, 12)
@@ -1035,8 +1038,8 @@ def normalizar_lista(itens: Iterable[LinkItem]) -> list[LinkItem]:
     for orgao in ("TCU", "STJ", "TCE-SP", "TCE-MG", "TCE-SC", "TCE-PE", "PNCP", "TCM-BA", "TCM-GO"):
 
         itens_orgao = por_orgao[orgao]
-        # O PNCP já chega com as modalidades alternadas, e a ordem deve ser mantida.
-        if orgao != "PNCP":
+        # O PNCP já chega com as modalidades alternadas, e o TCU, do mais recente ao mais antigo.
+        if orgao not in ("PNCP", "TCU"):
             itens_orgao.sort(
                 key=lambda item: (
                     pontuar_item(item),
@@ -1275,67 +1278,99 @@ def coletar_tce_pe() -> list[LinkItem]:
     print("TCE-PE sem itens dinâmicos aceitos. Mantidos links institucionais de referência.")
     return links_institucionais_publicacoes("TCE-PE", TCE_PE_LINKS_INSTITUCIONAIS)
 
+# Acórdãos do TCU: a seleção usa a ementa oficial. \b evita que "solicitação" conte como "licitação",
+# e a citação "por edital" não é edital de licitação.
+TCU_TEMA = re.compile(
+    r"\blicita|\bpregao\b|\bpregoeir|\bconcorrencia (?:publica|eletronica|na forma)|\binexigibilidade"
+    r"|\bdispensa (?:de licitacao|eletronica)|\bcredenciamento|registros? de precos|(?<!por )\bedital\b|14\.133"
+    r"|contratac\w+ direta|contratac\w+ publica|\btomada de precos|termo de referencia|pesquisa de precos"
+    r"|\bcertame|chamamento publico|\binexequ"
+)
+TCU_FORA_DO_TEMA = re.compile(
+    r"^(?:solicitacao do congresso|embargos|agravo|tomada de contas especial|aposentadoria|pensao)"
+    r"|embargos de declaracao|concurso publico|desestatizacao|leilao de reserva de capacidade"
+)
+
+# Palavras só de andamento processual, que não informam o assunto.
+TCU_ANDAMENTO = re.compile(
+    r"^(?:representacao(?: de licitante| com pedido de medida cautelar)?|denuncia|conhecimento|oitivas?(?: previas?)?"
+    r"|audiencias?|revelia|diligencias?|citacao|determinacao|recomendacao|monitoramento|ciencia|arquivamento"
+    r"|medida cautelar|referendo|processo apartado)[.]?$"
+)
+
+
+def resumir_ementa(sumario: str, limite: int = TCU_TAMANHO_EMENTA) -> str:
+    """Primeiras frases da ementa, sem cortar no meio; o texto é o do próprio Tribunal."""
+    texto = re.sub(r"\s+", " ", sumario).strip()
+    # Abreviaturas ("art.", "inc.") não encerram a frase.
+    frases = re.split(r"(?<=[^\W\d][^\W\d][.!?])(?<!\bart\.)(?<!\barts\.)(?<!\binc\.)\s+", texto, flags=re.IGNORECASE)
+    frases = [f for f in frases if not TCU_ANDAMENTO.match(normalizar_busca(f))]
+    texto = " ".join(frases)
+    if len(texto) <= limite:
+        return texto
+    resumo = ""
+    for frase in frases:
+        if len(resumo) + len(frase) + 1 > limite:
+            break
+        resumo = f"{resumo} {frase}".strip()
+    if len(resumo) >= 50:
+        return resumo
+    return texto[:limite].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
+
+
 def coletar_tcu_acordaos() -> list[LinkItem]:
+    encontrados: list[tuple[str, int, LinkItem]] = []
 
-    resultados: list[LinkItem] = []
-
-    url = f"{TCU_ACORDAOS_API}?inicio=0&quantidade={TCU_ACORDAOS_QUANTIDADE}"
-
-    payload = fetch_json_com_repeticao(url)
-
-    if not isinstance(payload, list):
-        return resultados
-
-    for registro in payload:
-        if not isinstance(registro, dict):
-            continue
-
-        tipo = str(registro.get("tipo", "")).strip()
-        ano_acordao = str(registro.get("anoAcordao", "")).strip()
-        numero_acordao = str(registro.get("numeroAcordao", "")).strip()
-        titulo_base = str(registro.get("titulo", "")).strip()
-        colegiado = str(registro.get("colegiado", "")).strip()
-        data_sessao = str(registro.get("dataSessao", "")).strip()
-        relator = str(registro.get("relator", "")).strip()
-        situacao = str(registro.get("situacao", "")).strip()
-        sumario = str(registro.get("sumario", "")).strip()
-        url_acordao = str(registro.get("urlAcordao", "")).strip()
-        url_pdf = str(registro.get("urlArquivoPDF", "")).strip()
-        url_arquivo = str(registro.get("urlArquivo", "")).strip()
-
-        if not titulo_base:
-            identificacao = " ".join(
-                parte for parte in (tipo, numero_acordao, ano_acordao, colegiado) if parte
-            ).strip()
-            titulo_base = identificacao or "Acórdão do Tribunal de Contas da União"
-
-        url_origem = url_acordao or url_pdf or url_arquivo
-        if not re.match(r"^https?://", url_origem, flags=re.IGNORECASE):
-            continue
-
-        data_publicacao = parse_data(data_sessao)
-        if not dentro_da_janela(data_publicacao):
-            continue
-
-        texto_analise = f"{titulo_base} {tipo} {colegiado} {relator} {situacao} {sumario}"
-
-        if not relevante(texto_analise):
-            continue
-
-        titulo_final = normalizar_titulo("TCU", titulo_base[:180].strip())
-        if not titulo_final:
-            continue
-
-        resultados.append(
-            LinkItem(
-                source="TCU",
-                title=titulo_final,
-                url=url_origem,
-                published_at=data_publicacao.date().isoformat(),
-            )
+    for pagina in range(TCU_ACORDAOS_PAGINAS):
+        if pagina:
+            time.sleep(TCU_PAUSA_ENTRE_PAGINAS)
+        url = (
+            f"{TCU_ACORDAOS_API}?inicio={pagina * TCU_ACORDAOS_QUANTIDADE}"
+            f"&quantidade={TCU_ACORDAOS_QUANTIDADE}"
         )
+        payload = fetch_json_com_repeticao(url)
+        if not isinstance(payload, list) or not payload:
+            break
 
-    return resultados
+        algum_na_janela = False
+        for registro in payload:
+            if not isinstance(registro, dict):
+                continue
+
+            data_sessao = parse_data(str(registro.get("dataSessao") or "").strip())
+            if not dentro_da_janela(data_sessao):
+                continue
+            algum_na_janela = True
+
+            numero = str(registro.get("numeroAcordao") or "").strip()
+            ano = str(registro.get("anoAcordao") or "").strip()
+            colegiado = str(registro.get("colegiado") or "").strip()
+            url_origem = str(
+                registro.get("urlAcordao") or registro.get("urlArquivoPdf") or registro.get("urlArquivo") or ""
+            ).strip()
+            # Acórdãos de relação vêm sem ementa e, por isso, sem indicação do assunto.
+            sumario = re.sub(r"\s+", " ", str(registro.get("sumario") or "")).strip()
+            ementa = resumir_ementa(sumario)
+
+            if not (ementa and numero.isdigit() and re.match(r"^https?://", url_origem, flags=re.IGNORECASE)):
+                continue
+            base = normalizar_busca(sumario[:260])
+            if not TCU_TEMA.search(base) or TCU_FORA_DO_TEMA.search(base):
+                continue
+
+            data_iso = data_sessao.date().isoformat()
+            encontrados.append((data_iso, int(numero), LinkItem(
+                source="TCU",
+                title=f"TCU - Acórdão {numero}/{ano} – {colegiado}: {ementa}",
+                url=url_origem,
+                published_at=data_iso,
+            )))
+
+        if not algum_na_janela:
+            break
+
+    encontrados.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [item for _, _, item in encontrados]
 
 def coletar_stj_jurisprudencia() -> list[LinkItem]:
     resultados: list[LinkItem] = []
